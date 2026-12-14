@@ -1,0 +1,10 @@
+# Ignore docs and helper scripts
+/README.md
+*.ps1
+
+# Ignore custom self-hosted files (tracked via their matching .pw.toml wrappers instead)
+/server.properties
+/server-icon.png
+
+# Ignore Windows folder icon settings
+desktop.ini

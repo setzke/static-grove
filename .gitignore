@@ -1,0 +1,18 @@
+# Exclude exported zips in root, /main/, and /dev/ (without blocking /zips/ or /resourcepacks/*.zip)
+/*.zip
+/main/*.zip
+/dev/*.zip
+
+# Exclude loose .jar binaries in /zips/ (they are still bundled inside the tracked .zip files)
+/zips/**/unsup.jar
+/zips/**/forge-*-installer.jar
+/zips/**/fabric-server-*.jar
+
+# Exclude local main-only override backup folder
+/main-overrides/
+
+# Exclude exported Modrinth modpacks
+*.mrpack
+
+# Exclude Windows folder icon settings
+desktop.ini

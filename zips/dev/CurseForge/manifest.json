@@ -1,0 +1,17 @@
+{
+  "minecraft": {
+    "version": "1.20.1",
+    "modLoaders": [
+      {
+        "id": "forge-47.4.28",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "Static Grove (DEV)",
+  "overrides": "overrides",
+  "files": [],
+  "image": "profileImage/PACK_ICON.png"
+}

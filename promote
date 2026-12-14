@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+
+if [ ! -d "dev" ] || [ ! -d "main" ]; then
+    echo "❌ Both 'dev' and 'main' folders must exist in the root directory!"
+    exit 1
+fi
+
+echo "⚠️  This will mirror /dev/ into /main/ (deleting removed files), apply /main-overrides/, and run ./refresh main."
+read -r -p "Proceed with promoting dev -> main? [y/N]: " CONFIRM
+
+if [[ ! "$CONFIRM" =~ ^[Yy]$ ]]; then
+    echo "Promotion cancelled."
+    exit 0
+fi
+
+echo ""
+echo "=== 1. Mirroring /dev/ -> /main/ ==="
+robocopy dev main //MIR //NJH //NJS //NDL
+
+
+if [ -d "main-overrides" ]; then
+    echo ""
+    echo "=== 2. Applying /main-overrides/ -> /main/ ==="
+    robocopy main-overrides main //E //NJH //NJS //NDL
+fi
+
+echo ""
+echo "=== 3. Refreshing /main/ ==="
+./refresh main
+
+echo "✅ Promotion complete! Review your diffs in GitHub Desktop before committing."
