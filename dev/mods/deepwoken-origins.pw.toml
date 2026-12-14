@@ -1,0 +1,13 @@
+name = "Deepwoken origins"
+filename = "Deepwoken Origins 1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cb26723128b4036711497b62908f714b8bafe40e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5026326
+project-id = 959516

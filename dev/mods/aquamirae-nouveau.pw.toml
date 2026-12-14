@@ -1,0 +1,13 @@
+name = "Aquamirae & Nouveau"
+filename = "aquamirae-nouveau-0.1.3-mc1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b8100ffa4b5d4c5429f835477d51e8acca48e23"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9470031
+project-id = 1767657

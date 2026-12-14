@@ -1,0 +1,13 @@
+name = "Legendary Shrines"
+filename = "legendaryshrines-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ab2e7969866bc94b64e2680c91c3e9a0cacff417"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8976654
+project-id = 1682081

@@ -1,0 +1,8 @@
+{
+  "$schema": "../../weapon.schema.json",
+  "format_version": 1,
+  "attack_speed": 1.2,
+  "attack_reach": 5.0,
+  "base_damage": 5.0,
+  "material_damage": {}
+}

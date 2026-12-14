@@ -1,0 +1,13 @@
+name = "Legendary Additions"
+filename = "legendary_additions-1.20.1-1.1.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8e89564d9f289654d01a1d7cab57aec1eb728194"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10062362
+project-id = 827467

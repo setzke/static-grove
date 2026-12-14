@@ -1,0 +1,5 @@
+#荣耀坩埚处理单个物品之间的间隔游戏刻数；1刻为当前默认速度。
+#Game ticks between individual Glory Crucible item-processing cycles; 1 tick preserves the current default speed.
+#Range: 1 ~ 72000
+itemProcessingIntervalTicks = 1
+

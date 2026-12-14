@@ -1,0 +1,60 @@
+#How often moving entities can add wear to the block under them.
+#Range: 1 ~ 20
+sampleIntervalTicks = 4
+#Minimum horizontal movement squared required before a step counts as trampling.
+#Range: 1.0E-4 ~ 1.0
+minHorizontalSpeedSq = 0.0025
+#Maximum stored erosion score on a grass block before it reaches the final erosion stage.
+#Range: 15 ~ 600
+maxWear = 75
+#Minimum valid trampling events required before a block can advance by one erosion stage.
+#Range: 1 ~ 20
+minTramplesPerStage = 2
+#How often stored wear decays back toward clean grass.
+#Range: 20 ~ 72000
+decayIntervalTicks = 400
+#How much wear is removed on each decay pass.
+#Range: 1 ~ 20
+decayAmount = 1
+#Base erosion score added by a walking player.
+#Range: 1 ~ 20
+playerWalkImpact = 2
+#Extra erosion score added when a player is sprinting.
+#Range: 0 ~ 20
+playerSprintBonus = 1
+#Erosion score added by large hoofed animals.
+#Range: 1 ~ 30
+hoofedImpact = 2
+#Erosion score added by medium farm animals.
+#Range: 1 ~ 20
+farmAnimalImpact = 1
+#Erosion score added by pigs when enabled.
+#Range: 0 ~ 20
+pigImpact = 1
+#Erosion score added by heavy creatures like wardens and hoglins.
+#Range: 1 ~ 30
+heavyCreatureImpact = 4
+#Chance for a valid non-player trampling attempt to fail before erosion is applied.
+#Range: 0.0 ~ 1.0
+creatureResistChance = 0.3333333333333333
+#Minimum fall distance required before the landing impact can erode grass.
+#Range: 0.0 ~ 100.0
+fallMinDistance = 4.0
+#Erosion chance at the minimum qualifying fall distance.
+#Range: 0.0 ~ 1.0
+fallMinErosionChance = 0.4
+#Fall distance where erosion becomes guaranteed.
+#Range: 0.0 ~ 100.0
+fallGuaranteedDistance = 20.0
+#Extra erosion score added on a successful qualifying landing impact.
+#Range: 0 ~ 30
+fallImpactBonus = 1
+#Whether qualifying fall impacts can generate erosion.
+fallErosionEnabled = true
+#Whether ravagers destroy vegetation while moving.
+ravagersDestroyVegetation = true
+#Whether eroded grass naturally regenerates over time.
+erosionRegenerationEnabled = true
+#Whether pigs contribute to erosion at all.
+pigsCreatePaths = true
+

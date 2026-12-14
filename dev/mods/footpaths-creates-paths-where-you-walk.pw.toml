@@ -1,0 +1,13 @@
+name = "Footpaths: Creates Paths Where You Walk!"
+filename = "footpaths-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a0020dea0c9d764f3f17f4e9b7d5eaace94b2c02"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7907505
+project-id = 1510362

@@ -1,0 +1,13 @@
+name = "Sophisticated Storage Create Integration"
+filename = "sophisticatedstoragecreateintegration-1.20.1-0.1.29.261.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "91716fd5db74ad79c646379fabf9c3cfc55993f3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9922502
+project-id = 1226755

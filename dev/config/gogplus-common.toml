@@ -1,0 +1,11 @@
+
+[gameplay]
+	#If true, the mobs will use advanced behaviors. Otherwise, they will keep original Gaia AI.
+	mobsUseAdvancedBehaviors = false
+	#The chance of Dhampir converting to Vampire on each attempt.
+	#Range: 0.0 ~ 1.0
+	dhampirConversionChance = 0.1
+	#Dhampir will try converting to Vampire after dealing this amount of damage.
+	#Range: 1.0 ~ 1.7976931348623157E308
+	dhampirConversionDamage = 50.0
+

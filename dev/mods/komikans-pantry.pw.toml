@@ -1,0 +1,13 @@
+name = "Komikan's Pantry"
+filename = "komikans_pantry-forge-1.20.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "727df0802efffaac48ac860afbd976626c4fbd69"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9864745
+project-id = 1836887

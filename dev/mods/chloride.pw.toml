@@ -1,0 +1,13 @@
+name = "(Sodium) Chloride"
+filename = "chloride-FORGE-mc1.20.1-v2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "65e3eb407d27365b093ed397a953b7e75fa4f7bf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10155673
+project-id = 931925

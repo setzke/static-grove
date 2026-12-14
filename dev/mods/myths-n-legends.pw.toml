@@ -1,0 +1,13 @@
+name = "Myths & Legends"
+filename = "mythsandlegends-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e5944eb19d95268ecfffe3d331cbf8ab6d1b8229"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9952457
+project-id = 1133244

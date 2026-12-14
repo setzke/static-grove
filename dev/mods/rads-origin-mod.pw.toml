@@ -1,0 +1,13 @@
+name = "Rads Origins - Origins Addon"
+filename = "rads_origin_mod-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a34347bc35ced857588883f0f394ebe5171c4800"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9927396
+project-id = 1734703

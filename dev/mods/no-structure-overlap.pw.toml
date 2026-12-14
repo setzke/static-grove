@@ -1,0 +1,13 @@
+name = "No Structure Overlap"
+filename = "nostructureoverlap-1.20.1-3.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5ac3e8510c4313becdc63cf60748f8d27d0647d5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9247137
+project-id = 1345407

@@ -1,0 +1,12 @@
+
+[General]
+	#Give MageMicon book on first join
+	give_magemicon_on_start = true
+	#A straight spell damage modifier that increases the final damage.
+	spells_modifier = 1.0
+	#Sends completely anonymous progression milestone counters (e.g. first ritual, entering Cradle)
+	#to help balance mod progression. Only sends: event name, mod version, and Minecraft version.
+	#NO usernames, UUIDs, IP addresses, world names, or hardware info are ever collected.
+	#Set to false to disable completely.
+	enable_analytics = true
+

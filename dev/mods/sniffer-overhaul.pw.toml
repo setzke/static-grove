@@ -1,0 +1,13 @@
+name = "Sniffer Overhaul"
+filename = "snifferoverhaul_JEI-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "820f6121e3064ef1ac05187dc4118a859bfee17e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7824634
+project-id = 1494681

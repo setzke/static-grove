@@ -1,0 +1,13 @@
+name = "Deadly Weather: lightning/thunder storms"
+filename = "more_thunder-1.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "938fc20d99f1e20c1c9df3c874164321d7c77038"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6958175
+project-id = 1340183

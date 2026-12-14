@@ -1,0 +1,13 @@
+name = "HexDebug"
+filename = "hexdebug-forge-0.9.1+1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ff03ad535ef9273cce33942846b66476507bc5a3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9317629
+project-id = 1016340

@@ -1,0 +1,13 @@
+name = "Ars Conflux"
+filename = "ars-conflux-0.1.58-mc1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b2a75e2123d9653721f20faa59eb200561ce6855"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10082679
+project-id = 1737308

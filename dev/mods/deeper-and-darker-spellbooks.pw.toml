@@ -1,0 +1,13 @@
+name = "Deeper and Darker: Spellbooks"
+filename = "darkermagic-1.4.0-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "01b93ec052af69f2f868dc91be627bf6c8525a9d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9326774
+project-id = 1432746

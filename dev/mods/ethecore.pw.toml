@@ -1,0 +1,13 @@
+name = "Ethecore"
+filename = "ethecore-0.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fc3a50b83efdc241891e1e6ef89bcaef03236e3d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9929730
+project-id = 1531354

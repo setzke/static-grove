@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Compatibility settings of Better Weaponry.",
+  "type": "object",
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "title": "File format version",
+      "description": "Do not change this value.\nRange: 1 to 1 · Default: 1",
+      "default": 1
+    },
+    "reach_enabled": {
+      "type": "boolean",
+      "title": "Weapon reach",
+      "description": "Each weapon uses its own attack reach. It also turns off when a mod of the list below is loaded.\nDefault: true",
+      "default": true
+    },
+    "balance_abilities": {
+      "type": "boolean",
+      "title": "Balance abilities",
+      "description": "With Combat Ascended, weapons with abilities deal slightly less damage.\nDefault: false",
+      "default": false
+    },
+    "reach_disabled_by_mods": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "string"
+      },
+      "title": "Mods with their own reach",
+      "description": "If one of these mods is loaded, weapons no longer apply their own reach. With Combat Ascended, Better Combat or Epic Fight, the Attack Reach line in tooltips is left to them.\nExamples: bettercombat, combat_reforged, epicfight"
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "patternProperties": {
+    "^_": {}
+  },
+  "additionalProperties": false
+}

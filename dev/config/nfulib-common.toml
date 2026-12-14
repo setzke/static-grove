@@ -1,0 +1,21 @@
+
+[common]
+	#If true, SaveDataLocationRedirector will take effect. Setting it false could improve the performance, but it may cause game objects (entities, items, blocks etc.) to disappear if you're using save data from an old version.
+	enablesSaveDataPorter = true
+	#Amount of ticks between two entity synchronization actions of NFU Entity Synchers. Increasing this value (i.e. reducing the frequency) may improve the performance, but might cause synchronization issues.
+	#Range: 1 ~ 100
+	entitySyncherInterval = 5
+
+[fixes]
+	#Fix of a vanilla issue that some flying mobs' flying speed is not multiplied by AI speed modifiers (MC-172801). If some mob's flying speed goes wrong, consider disabling this config entry.
+	enablesFlyingSpeedScalingFix = true
+
+[debug]
+	#Debug options. Only enable them when you're debugging or testing mods or modpacks.These options will enable extra output or checks, and may cause lags or verbose messages.
+	#If true, it will enable debug actions defined in NFUDebugStatics, like debug output in the chatting box.
+	debugMessageOutput = false
+	#If true, the NFU Entity Component system will check hierarchy validity in runtime. Setting this true will throw exception if the hierarchy is wrong, but will cause extra resource cost. Recommended to open only when in a debug environment.
+	entityComponentHierarchyCheck = false
+	#If true, when an exception is thrown on entity saving to or loading from save data, the game will crash instead of skipping the entity.
+	crashesOnEntityLoadFails = false
+

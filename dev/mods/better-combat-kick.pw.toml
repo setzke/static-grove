@@ -1,0 +1,13 @@
+name = "Better Combat Kick"
+filename = "bettercombat-kick-4.0.1-neo-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3f4564e603c6944329ba9e3f7fbd04b2d4c2b0bb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9740167
+project-id = 1752141

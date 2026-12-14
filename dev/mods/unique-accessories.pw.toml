@@ -1,0 +1,13 @@
+name = "Unique Accessories"
+filename = "uniqueaccessories-2.0.1-forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b3fc785b4358235184bc5387af6649728393e54"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9244682
+project-id = 1336987

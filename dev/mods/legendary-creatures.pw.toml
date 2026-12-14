@@ -1,0 +1,13 @@
+name = "Legendary Creatures"
+filename = "legendarycreatures-1.20.1-1.2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "813d16131a595554663534b5b1426a496e69b0b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10054223
+project-id = 837157

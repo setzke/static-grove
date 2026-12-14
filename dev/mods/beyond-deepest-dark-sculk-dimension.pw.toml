@@ -1,0 +1,13 @@
+name = "Beyond Deepest Dark - Sculk Dimension"
+filename = "beyond_deepest_dark-1.271_hotfix-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d3875af8703401317546bb7007c5db2ddb8ad998"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7710516
+project-id = 1450057

@@ -1,0 +1,13 @@
+name = "Air Chidori Origin - Origins Addon"
+filename = "airchidori-forge-1.20.1-1.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4b032bb3ee9dbaf651945475098d8d0d9e2c3499"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5106439
+project-id = 830265

@@ -1,0 +1,13 @@
+name = "Quad"
+filename = "Quad-1.2.9+1.20.4-Forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fc8f553f3d64dac3c4e410c2cd82b0e4c83b5d2d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5900857
+project-id = 932715

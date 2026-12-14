@@ -1,0 +1,13 @@
+name = "Decorative paths"
+filename = "Decorativepaths-1.20.1-v1.6-Forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cab4bf82227a7168c90c678f402bfc2e4249b964"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9982803
+project-id = 1027031

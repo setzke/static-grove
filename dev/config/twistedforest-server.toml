@@ -1,0 +1,6 @@
+spawnChance = 0.05
+spruceForestSpawnChance = 0.25
+maxSpawnLight = 7
+detectionRange = 32.0
+chaseSpeed = 0.42
+viewHalfAngle = 65.0

@@ -1,0 +1,13 @@
+name = "Crop Critters"
+filename = "cropcritters-forge-1.20.1-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d75a0e001ebfd4bc8aed6eceeb651a01e69dbdc7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8790315
+project-id = 1338167

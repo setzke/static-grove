@@ -1,0 +1,12 @@
+
+[client]
+	#移除生存与创造背包界面上的 Accessories 按钮，并取消注册其独立快捷键。
+	#Remove the Accessories button from survival/creative inventory screens and omit registering its standalone keymapping.
+	hideAccessoriesUi = true
+	#将客户端调用打开 Accessories 界面的行为重定向为打开 Curios 界面。
+	#Redirect client-side calls opening the Accessories screen to open the Curios screen.
+	redirectOpenToCurios = true
+	#允许未单独注册 3D 渲染器的原生 Accessories 饰品使用 Accessories 默认佩戴渲染器。
+	#Allow genuine Accessories items without a custom 3D renderer to use Accessories' DefaultAccessoryRenderer.
+	enableDefaultAccessoryRenderer = true
+

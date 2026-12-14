@@ -1,0 +1,11 @@
+{
+  "$schema": "../compat.schema.json",
+  "format_version": 1,
+  "reach_enabled": true,
+  "balance_abilities": false,
+  "reach_disabled_by_mods": [
+    "bettercombat",
+    "combat_reforged",
+    "epicfight"
+  ]
+}

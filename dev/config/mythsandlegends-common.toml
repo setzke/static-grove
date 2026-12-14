@@ -1,0 +1,278 @@
+
+[general]
+	#Enable or disable Boss Music
+	enable = true
+	#Should Override Minecraft Cape
+	overrideMinecraftCape = false
+	#Enable Blood Moon Event
+	enable_blood_moon = true
+
+[mobs]
+	#Enable or disable Imp
+	disable_imp = false
+
+[imp]
+	#Health for Imp
+	#Range: 2.5 ~ 1.7976931348623157E308
+	health = 5.0
+	#Damage for Imp
+	#Range: 1.5 ~ 1.7976931348623157E308
+	damage = 3.0
+	#Flying Speed for Imp
+	#Range: 0.5 ~ 1.7976931348623157E308
+	flying_speed = 0.6
+
+[imp_clone]
+	#Health for Imp Clone
+	#Range: 1.25 ~ 1.7976931348623157E308
+	health = 2.5
+	#Damage for Imp Clone
+	#Range: 0.75 ~ 1.7976931348623157E308
+	damage = 1.5
+	#Flying Speed for Imp Clone
+	#Range: 0.5 ~ 1.7976931348623157E308
+	flying_speed = 0.6
+
+[gargoyle]
+	#Health for Gargoyle
+	#Range: 30.0 ~ 1.7976931348623157E308
+	health = 60.0
+	#Damage for Gargoyle
+	#Range: 4.0 ~ 1.7976931348623157E308
+	damage = 6.0
+	#Attack Knockback for Gargoyle
+	#Range: 0.5 ~ 2.0
+	attack_knockback = 1.2
+	#Knockback Resistance for Gargoyle
+	#Range: 0.3 ~ 1.0
+	knockback_resistance = 1.0
+
+[black_charro]
+	#Health for Black Charro
+	#Range: 300.0 ~ 1.7976931348623157E308
+	health = 370.0
+	#Armor for Black Charro
+	#Range: 0.0 ~ 1.7976931348623157E308
+	armor = 4.0
+	#Damage for Black Charro
+	#Range: 3.0 ~ 1.7976931348623157E308
+	damage = 5.0
+	#Knockback Resistance for Black Charro
+	#Range: 0.25 ~ 1.0
+	knockback_resistance = 1.0
+	#Message Cooldown for Black Charro
+	#Range: > 300
+	message_cooldown = 350
+
+[condemned]
+	#Health for Condemned Soul
+	#Range: 8.0 ~ 1.7976931348623157E308
+	health = 12.0
+	#Damage for Condemned Soul
+	#Range: 2.0 ~ 1.7976931348623157E308
+	damage = 2.0
+
+[possessed_armor]
+	#Health for Possessed Armor
+	#Range: 15.0 ~ 1.7976931348623157E308
+	health = 30.0
+	#Armor value for Possessed Armor
+	#Range: 4.0 ~ 1.7976931348623157E308
+	armor = 8.0
+	#Armor toughness for Possessed Armor
+	#Range: 4.0 ~ 1.7976931348623157E308
+	armor_toughness = 8.0
+	#Damage for Possessed Armor
+	#Range: 6.0 ~ 1.7976931348623157E308
+	damage = 6.0
+	#Attack Knockback for Possessed Armor
+	#Range: 0.4 ~ 1.7976931348623157E308
+	attack_knockback = 1.0
+	#Knockback Resistance for Possessed Armor
+	#Range: 0.4 ~ 1.7976931348623157E308
+	knockback_resistance = 1.0
+
+[possessed_armor_archer]
+	#Health for Possessed Armor Archer
+	#Range: 15.0 ~ 1.7976931348623157E308
+	health = 30.0
+	#Armor value for Possessed Armor Archer
+	#Range: 4.0 ~ 1.7976931348623157E308
+	armor = 8.0
+	#Armor toughness for Possessed Armor Archer
+	#Range: 4.0 ~ 1.7976931348623157E308
+	armor_toughness = 8.0
+	#Damage for Possessed Armor Archer
+	#Range: 6.0 ~ 1.7976931348623157E308
+	damage = 6.0
+	#Attack Knockback for Possessed Armor Archer
+	#Range: 0.4 ~ 1.7976931348623157E308
+	attack_knockback = 1.0
+	#Knockback Resistance for Possessed Armor Archer
+	#Range: 0.4 ~ 1.7976931348623157E308
+	knockback_resistance = 1.0
+
+[possessed_armor_lancer]
+	#Health for Possessed Armor Lancer
+	#Range: 30.0 ~ 1.7976931348623157E308
+	health = 60.0
+	#Armor value for Possessed Armor Lancer
+	#Range: 5.0 ~ 1.7976931348623157E308
+	armor = 10.0
+	#Armor toughness for Possessed Armor Lancer
+	#Range: 5.0 ~ 1.7976931348623157E308
+	armor_toughness = 8.0
+	#Damage for Possessed Armor Lancer
+	#Range: 4.0 ~ 1.7976931348623157E308
+	damage = 6.0
+	#Attack Knockback for Possessed Armor Lancer
+	#Range: 0.4 ~ 1.7976931348623157E308
+	attack_knockback = 1.0
+	#Knockback Resistance for Possessed Armor Lancer
+	#Range: 0.5 ~ 1.7976931348623157E308
+	knockback_resistance = 1.0
+
+[possessed_armor_inquisitor]
+	#Health for Possessed Armor Inquisitor
+	#Range: 120.0 ~ 1.7976931348623157E308
+	health = 120.0
+	#Armor value for Possessed Armor Inquisitor
+	#Range: 10.0 ~ 1.7976931348623157E308
+	armor = 12.0
+	#Armor toughness for Possessed Armor Inquisitor
+	#Range: 10.0 ~ 1.7976931348623157E308
+	armor_toughness = 12.0
+	#Damage for Possessed Armor Inquisitor
+	#Range: 6.0 ~ 1.7976931348623157E308
+	damage = 8.0
+	#Attack Knockback for Possessed Armor Inquisitor
+	#Range: 0.6 ~ 1.7976931348623157E308
+	attack_knockback = 1.0
+	#Knockback Resistance for Possessed Armor Inquisitor
+	#Range: 0.6 ~ 1.7976931348623157E308
+	knockback_resistance = 1.0
+
+[alp]
+	#Health for Alp
+	#Range: 10.0 ~ 1.7976931348623157E308
+	health = 10.0
+
+[abaddon]
+	#Health for Abaddon
+	#Range: 35.0 ~ 1.7976931348623157E308
+	health = 45.0
+	#Armor value for Abaddon
+	#Range: 3.5 ~ 1.7976931348623157E308
+	armor = 3.5
+	#Damage for Abaddon
+	#Range: 5.0 ~ 1.7976931348623157E308
+	damage = 6.5
+
+[scorched_sentinel]
+	#Health for Scorched Sentinel
+	#Range: 30.0 ~ 1.7976931348623157E308
+	health = 35.0
+	#Damage for Scorched Sentinel
+	#Range: 5.0 ~ 1.7976931348623157E308
+	damage = 6.0
+
+[karakondjul]
+	#Health for Karakondjul
+	#Range: 35.0 ~ 1.7976931348623157E308
+	health = 50.0
+	#Armor for Karakondjul
+	#Range: 2.5 ~ 1.7976931348623157E308
+	armor = 5.0
+	#Armor Toughness for Karakondjul
+	#Range: 1.5 ~ 1.7976931348623157E308
+	armor_toughness = 2.5
+	#Damage for Karakondjul
+	#Range: 5.0 ~ 1.7976931348623157E308
+	damage = 5.5
+	#Knockback Resistance for Karakondjul
+	#Range: 0.2 ~ 1.7976931348623157E308
+	knockback_resistance = 0.3
+
+[lampad]
+	#Health for Lampad
+	#Range: 35.0 ~ 1.7976931348623157E308
+	health = 35.0
+	#Armor for Lampad
+	#Range: 0.0 ~ 1.7976931348623157E308
+	armor = 2.0
+	#Damage for Lampad
+	#Range: 5.0 ~ 1.7976931348623157E308
+	damage = 6.0
+
+[amarok]
+	#Health for Amarok
+	#Range: 50.0 ~ 1.7976931348623157E308
+	health = 100.0
+	#Armor for Amarok
+	#Range: 2.0 ~ 6.0
+	armor = 4.0
+	#Damage for Amarok
+	#Range: 6.0 ~ 1.7976931348623157E308
+	damage = 8.0
+
+[eidolon]
+	#Health for Eidolon
+	#Range: 35.0 ~ 1.7976931348623157E308
+	health = 45.0
+	#Damage for Eidolon
+	#Range: 4.0 ~ 1.7976931348623157E308
+	damage = 6.5
+	#Knockback Resistance for Eidolon
+	#Range: 0.5 ~ 1.0
+	knockback_resistance = 0.8
+
+[jiangshi]
+	#Health for Jiangshi
+	#Range: 15.0 ~ 1.7976931348623157E308
+	health = 25.0
+	#Armor for Jiangshi
+	#Range: 1.0 ~ 1.7976931348623157E308
+	armor = 2.0
+	#Damage for Jiangshi
+	#Range: 4.0 ~ 1.7976931348623157E308
+	damage = 4.0
+
+[gearbound_headsman]
+	#Health for Gearbound Headsman
+	#Range: 30.0 ~ 1.7976931348623157E308
+	health = 45.0
+	#Armor Toughness for Gearbound Headsman
+	#Range: 1.0 ~ 1.7976931348623157E308
+	armor_toughness = 2.0
+	#Damage for Gearbound Headsman
+	#Range: 5.0 ~ 1.7976931348623157E308
+	damage = 6.5
+	#Knockback Resistance for Gearbound Headsman
+	#Range: 0.5 ~ 1.0
+	knockback_resistance = 0.8
+
+[shade_jelly]
+	#Health for Shade Jelly
+	#Range: 8.0 ~ 1.7976931348623157E308
+	health = 10.0
+	#Flying Speed for Shade Jelly
+	#Range: 0.35 ~ 1.7976931348623157E308
+	flying_speed = 0.45
+	#Knockback Resistance for Shade Jelly
+	#Range: 0.1 ~ 1.7976931348623157E308
+	knockback_resistance = 0.15
+
+[omecuaime]
+	#Health for Omecuaime
+	#Range: 100.0 ~ 1.7976931348623157E308
+	health = 125.0
+	#Armor for Omecuaime
+	#Range: 2.0 ~ 1.7976931348623157E308
+	armor = 4.0
+	#Damage for Omecuaime
+	#Range: 12.0 ~ 1.7976931348623157E308
+	damage = 12.0
+	#Attack Knockback for Omecuaime
+	#Range: 1.5 ~ 1.7976931348623157E308
+	attack_knockback = 2.0
+

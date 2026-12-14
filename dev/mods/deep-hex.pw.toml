@@ -1,0 +1,13 @@
+name = "Deep Hex"
+filename = "Deep-Hex-v2.0.0-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e03809cfebf1edff2aab4f7671706ff019713294"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9476687
+project-id = 1772218

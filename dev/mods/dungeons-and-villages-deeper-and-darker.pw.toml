@@ -1,0 +1,13 @@
+name = "Dungeons And Villages: Deeper and Darker"
+filename = "DaV DeeperAndDarker 1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6b9ed7c4c518a8d4b411f80d854702e9500adf4b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9049315
+project-id = 1481113

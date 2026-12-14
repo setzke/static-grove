@@ -1,0 +1,51 @@
+
+[gaia_blade]
+	#Maximum Gaia Blade level.
+	#Range: 1 ~ 100
+	maxLevel = 10
+	#Gaia kills required for each Gaia Blade level.
+	#Range: 1 ~ 1000
+	killsPerLevel = 10
+	#Gaia Blade cooldown at level 1, in seconds.
+	#Range: 0 ~ 3600
+	levelOneCooldownSeconds = 50
+	#Gaia Blade cooldown at maximum level, in seconds.
+	#Range: 0 ~ 3600
+	maxLevelCooldownSeconds = 5
+	#Bonus drop chance at Gaia Blade level 1. 0.01 = 1%.
+	#Range: 0.0 ~ 1.0
+	levelOneBonusDropChance = 0.01
+	#Bonus drop chance at maximum Gaia Blade level. 1.0 = 100%.
+	#Range: 0.0 ~ 1.0
+	maxLevelBonusDropChance = 1.0
+	#Entity ids that count as Gaia targets.
+	#Botania Gaia Guardian uses id: botania:doppleganger
+	gaiaEntityIds = ["botania:doppleganger"]
+	#Additional items that may drop from Gaia when using Gaia Blade.
+	#Format: modid:item,min_count,max_count
+	#Examples:
+	#minecraft:diamond,1,3
+	#botania:gaia_ingot,1,1
+	#thermal:enderium_ingot,1,2
+	#One shared roll uses the blade chance. If it succeeds, every configured entry drops.
+	gaiaBladeBonusDrops = ["gaiarelics:nifl_essence,5,20", "gaiarelics:yggdrasil_essence,5,20", "gaiarelics:muspel_essence,5,20"]
+
+[gaia_echo_blade]
+	#Maximum Echo stored by Gaia Echo Blade.
+	#Range: 1 ~ 10000
+	maxEcho = 100
+	#Echo required for each main-loot bonus step.
+	#Range: 1 ~ 10000
+	echoPerLootStep = 10
+	#Main-loot duplicate chance added per Echo step, in percent.
+	#Range: 0 ~ 100
+	lootChancePerStep = 10
+
+[valkyrie_feather]
+	#Temporary flight duration, in seconds.
+	#Range: 1 ~ 3600
+	flightDurationSeconds = 30
+	#Cooldown after temporary flight ends, in seconds.
+	#Range: 0 ~ 3600
+	cooldownSeconds = 60
+

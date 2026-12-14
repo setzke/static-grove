@@ -1,0 +1,308 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Better Weaponry weapon file",
+  "type": "object",
+  "properties": {
+    "format_version": {
+      "type": "integer",
+      "minimum": 1.0,
+      "maximum": 1.0,
+      "title": "Format version",
+      "description": "Version of the file format. Leave it at 1.\nRange: 1 to 1 · Default: 1",
+      "default": 1
+    },
+    "attack_speed": {
+      "type": "number",
+      "minimum": 0.1,
+      "maximum": 20.0,
+      "title": "Attack speed",
+      "description": "Attacks per second at full strength (vanilla sword: 1.6). Above 2, part of the hits on a single target are lost to its invulnerability time.\nRange: 0.1 to 20 · Default: 1.6",
+      "default": 1.6
+    },
+    "attack_reach": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 64.0,
+      "title": "Attack reach",
+      "description": "How far away you can hit entities, in blocks (vanilla: 3).\nRange: 0.5 to 64 · Default: 3",
+      "default": 3.0
+    },
+    "base_damage": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1024.0,
+      "title": "Base damage",
+      "description": "Damage of the wooden version, as shown on the tooltip. Each material multiplies it by its own factor (stone ×1.25, iron ×1.5, diamond ×1.75, netherite ×2, gold ×1) and rounds it to the nearest half point.\nRange: 0 to 1024 · Default: 4",
+      "default": 4.0
+    },
+    "material_damage": {
+      "type": "object",
+      "properties": {
+        "wooden": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "stone": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "iron": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "golden": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "diamond": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "netherite": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "steel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "bronze": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "silver": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "lead": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "nickel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "aluminum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "electrum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "constantan": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "osmium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "refined_obsidian": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "refined_glowstone": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "invar": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "signalum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "lumium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "enderium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "brass": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "andesite_alloy": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "manasteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "elementium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "terrasteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "ironwood": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "steeleaf": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "knightmetal": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "fiery": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "certus_quartz": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "fluix": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "zanite": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "gravitite": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "warden": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "dragonbone": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "fire_dragonsteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "ice_dragonsteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "lightning_dragonsteel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "cobalt": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "manyullyn": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "allthemodium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "vibranium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "unobtainium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "ignitium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "cursium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "cloggrum": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "froststeel": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "utherium": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        },
+        "forgotten": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1024.0
+        }
+      },
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0.0,
+        "maximum": 1024.0
+      },
+      "title": "Damage per material",
+      "description": "Forces the damage of some materials, for example { \"golden\": 6 }. Materials that are not listed use base_damage × their factor.\nRange: 0 to 1024"
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "patternProperties": {
+    "^_": {}
+  },
+  "additionalProperties": false
+}

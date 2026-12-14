@@ -1,0 +1,13 @@
+name = "Rice Delight (A Farmer's Delight Add-on)"
+filename = "rice-delight-forge-1.20.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fe5e8a1902f2cd7cf4b286a96ec847525e9691aa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8465562
+project-id = 1419951

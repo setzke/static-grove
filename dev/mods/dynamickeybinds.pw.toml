@@ -1,0 +1,13 @@
+name = "DynamicKeybinds"
+filename = "dynamickeybinds-forge-1.20.1-0.1.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0a42594a3f8728883d7f80a7e1987f7ba889eb6d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9796980
+project-id = 1495267

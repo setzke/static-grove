@@ -1,0 +1,13 @@
+name = "Beyond Legendary (Iron's Spells n' Spellbooks)"
+filename = "beyond-legendary-1.20.1-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8ea39fd8ed8a959e2dec3ade42832dea9c13c473"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9127375
+project-id = 1710566

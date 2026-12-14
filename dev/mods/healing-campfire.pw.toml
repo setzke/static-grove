@@ -1,0 +1,13 @@
+name = "Healing Campfire"
+filename = "healingcampfire-1.20.1-7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "960c9e2b7d40caffd9dc347aa8098dd87d2bcb27"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9374424
+project-id = 342623
