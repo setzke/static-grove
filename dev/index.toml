@@ -6896,6 +6896,16 @@ file = "resourcepacks/Quark Programmer Art.zip"
 hash = "41cb720cf256a12ea247b2f38068b363aa5b1675470c4b5aa66850701a78bc4d"
 
 [[files]]
+file = "server-icon.pw.toml"
+hash = "f4f669fe2e7f5ba4e26ff9dea630004709de833b66e4ff216ce70ead23dddf4b"
+metafile = true
+
+[[files]]
+file = "server.properties.pw.toml"
+hash = "bcff8cded090d77a2dcc5ed2d8988b7bdafd35f5415761dfe792cfdbc0849c15"
+metafile = true
+
+[[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
 hash = "960ff0bf24fac909dd6c99fc7a3630d833c21937c07f2c713c8b43ba308185bc"
 metafile = true

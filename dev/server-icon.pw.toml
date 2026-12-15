@@ -1,0 +1,8 @@
+name = "server icon"
+filename = "server-icon.png"
+side = "server"
+
+[download]
+url = "https://setzke.github.io/static-grove/dev/server-icon.png"
+hash-format = "sha256"
+hash = "695a720f76951e5e3b0216dac6462f5cd4411dfd0f70a4cb6ff56f741907068f"
