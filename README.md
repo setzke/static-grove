@@ -21,6 +21,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 * `dynamickeybinds` -> `both`
 * ❌ `ars curios book` (1.21.1 mod in a 1.20.1 pack = crash)
 * ❌ `deeper-and-darker-spellbooks` (crash)
+* `server.properties` & `server-icon.png` included in pack (_oops!_)
 
 `dev` **v0.1.1**
 * Moved shader packs to shaderpacks folder, and set them client-side only
