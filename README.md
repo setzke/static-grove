@@ -7,7 +7,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.0.0-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.0-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -19,13 +19,14 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 `dev` **v0.1.0**
 * Initial release!
 * Import base modpack ([Static Grove](https://www.curseforge.com/minecraft/modpacks/static-grove/files/10259434))
-* Added instance icons in zips for Prism / Curseforge
+* Added instance icons in zips for `Prism` / `CurseForge`
 * Added server icon, MOTD, default server list
-* added "Configured Defaults" so I can put my changes there (apply if file doesn't exist / first run) and not overwrite config folder which could be changed by users.
+* Added `Configured Defaults` so I can put my changes there (apply if file doesn't exist / first run) and not overwrite `config` folder which could be changed by users.
+* `unsup` | `1.3.0` -> `1.3-snap.272+8777a4129b` (grab newer CF mods)
 
 <details>
 <summary>Older Updates</summary>
 
-* Previous patch notes will go here.
+* Nothing to see here! Today is my birthday, though!
 
 </details>
