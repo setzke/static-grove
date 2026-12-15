@@ -5323,7 +5323,7 @@ metafile = true
 
 [[files]]
 file = "mods/dynamickeybinds.pw.toml"
-hash = "3199880d7ad32b76d1c0a3053546d2204b10670698b4a70c76298b44d8e0927d"
+hash = "44c0a96598348487555caf0d9f4c7a4f94a47395fdce6f1788d1888d1a37d032"
 metafile = true
 
 [[files]]
