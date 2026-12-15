@@ -7,7 +7,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.1-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.2-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -19,6 +19,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 `dev` **v0.1.2**
 * `Epic Tweaks` -> `client`
 * `dynamickeybinds` -> `both`
+* ❌ `ars curios book`
 
 `dev` **v0.1.1**
 * Moved shader packs to shaderpacks folder, and set them client-side only

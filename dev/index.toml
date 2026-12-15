@@ -4777,11 +4777,6 @@ hash = "176b710b9d27b51d38bd9d80f87773a86e1d7a960bba2438d70675cb5fee9701"
 metafile = true
 
 [[files]]
-file = "mods/ars-curios-book.pw.toml"
-hash = "497d94b8fb0ee2f4138d6edb5cec4462541c7ffa74785d331438949f1272db73"
-metafile = true
-
-[[files]]
 file = "mods/ars-elemental.pw.toml"
 hash = "75f86a754e146de4246da9efa839bab8a0becd9d637567bafd2d02ca813a7f48"
 metafile = true
