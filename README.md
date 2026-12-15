@@ -7,7 +7,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.2-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.3-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -16,12 +16,17 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 ## Changelog
 
 ### Dec 14, 2026
+
+`dev` **v0.1.3**
+* ❌ `konkrete`
+
 `dev` **v0.1.2**
 * `Epic Tweaks` -> `client`
 * `dynamickeybinds` -> `both`
 * ❌ `ars curios book` (1.21.1 mod in a 1.20.1 pack = crash)
 * ❌ `deeper-and-darker-spellbooks` (crash)
 * `server.properties` & `server-icon.png` included in pack (_oops!_)
+
 
 `dev` **v0.1.1**
 * Moved shader packs to shaderpacks folder, and set them client-side only
