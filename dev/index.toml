@@ -5247,11 +5247,6 @@ hash = "512f7a77cccb8f844e71fbb23e41cfdd9bfd9b62ea9294231037bd48393b77f9"
 metafile = true
 
 [[files]]
-file = "mods/deeper-and-darker-spellbooks.pw.toml"
-hash = "d6cde9132256de84db43a8c6d029e0b4e7ea17b78d1e446230f63a08f16223cf"
-metafile = true
-
-[[files]]
 file = "mods/deeperdarker.pw.toml"
 hash = "e50740a50bdeef70e78fc991fbc8eee9dbb4bacd11f5e7cbf10f4c46cb5fd0aa"
 metafile = true

@@ -19,7 +19,8 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 `dev` **v0.1.2**
 * `Epic Tweaks` -> `client`
 * `dynamickeybinds` -> `both`
-* ❌ `ars curios book`
+* ❌ `ars curios book` (1.21.1 mod in a 1.20.1 pack = crash)
+* ❌ `deeper-and-darker-spellbooks` (crash)
 
 `dev` **v0.1.1**
 * Moved shader packs to shaderpacks folder, and set them client-side only
