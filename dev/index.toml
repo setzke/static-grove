@@ -5323,7 +5323,7 @@ metafile = true
 
 [[files]]
 file = "mods/dynamickeybinds.pw.toml"
-hash = "7f0daf41cbf9066f4d75124776cecf8b213a51203130cc28fe528ecb29254303"
+hash = "3199880d7ad32b76d1c0a3053546d2204b10670698b4a70c76298b44d8e0927d"
 metafile = true
 
 [[files]]
@@ -6904,10 +6904,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/Quark Programmer Art.zip"
 hash = "41cb720cf256a12ea247b2f38068b363aa5b1675470c4b5aa66850701a78bc4d"
-
-[[files]]
-file = "set-client-sides.sh"
-hash = "3ee23a2cf357874dbf3e5a23240c50288a38549dec8c88fcfa15c0b33478085a"
 
 [[files]]
 file = "shaderpacks/bliss-shader.pw.toml"
