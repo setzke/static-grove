@@ -4604,6 +4604,10 @@ file = "config/zeta-common.toml"
 hash = "684816927033626b990f8e277a43c0e24f6ef650cb38f9fee935f974fffd7392"
 
 [[files]]
+file = "configureddefaults/servers.dat"
+hash = "1373928fd5b924c02538b74722924ba84aa6090238a21eafb4c94e745711fd85"
+
+[[files]]
 file = "hysteria-shaders.pw.toml"
 hash = "1841c267e627188275feb877ff1a7a726ed1ecb329a011e4441bbdebe47143e2"
 metafile = true
@@ -5035,6 +5039,11 @@ metafile = true
 [[files]]
 file = "mods/common-network.pw.toml"
 hash = "12b4c157fc2d65ed665c939442e5e0dd0727e018026855e2baf33e8b52e937ad"
+metafile = true
+
+[[files]]
+file = "mods/configured-defaults.pw.toml"
+hash = "28e94fb73ed15cd65a06f9d9f456cdbe210c513d6326ab16c9d8b59d83c76b93"
 metafile = true
 
 [[files]]
