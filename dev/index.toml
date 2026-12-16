@@ -5812,11 +5812,6 @@ hash = "eb57fdea16391c1092153574438654d0afd6752f17b7762af4f2782d82cb1016"
 metafile = true
 
 [[files]]
-file = "mods/legendary-additions.pw.toml"
-hash = "44afd5e428f1c134f1acb82a422a2992eb8dfc6ad13b3d1e6108c7d7301c559a"
-metafile = true
-
-[[files]]
 file = "mods/legendary-creatures.pw.toml"
 hash = "af069223acc28caabc2aa4c14ea8f5ad772f72941f7f209fd4c4afc5804ff0d9"
 metafile = true
