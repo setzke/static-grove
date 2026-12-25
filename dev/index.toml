@@ -3525,7 +3525,7 @@ hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
-hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+hash = "e335b70471b1d76a2f9548f216e6fc7251e31395b631b4189e008e24e95c1662"
 
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
@@ -3725,7 +3725,7 @@ hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "388368aaad0482a6b7632190e4e5df6d23531efabf80ddcb112a4470c2bcdfa7"
+hash = "c0466f0fbf7889f78d3b4ba2a82d966a07e3d0b3e0e09e1245131b80747d66bb"
 
 [[files]]
 file = "config/monolib-common.toml"
@@ -4002,6 +4002,10 @@ hash = "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278"
 [[files]]
 file = "config/resourceful-config-web.json"
 hash = "2cd7703fed50287ff6456d8b317f7117941115a10826be774fda776f6551ea38"
+
+[[files]]
+file = "config/resourcepackoverrides.json"
+hash = "751730507e733162a61064300f0f7bcb9f1500d4a33bb9ca9c9a15c119c6bccf"
 
 [[files]]
 file = "config/ribbits-forge-1_20_1.toml"
@@ -4656,10 +4660,6 @@ file = "config/zeta-common.toml"
 hash = "684816927033626b990f8e277a43c0e24f6ef650cb38f9fee935f974fffd7392"
 
 [[files]]
-file = "configureddefaults/servers.dat"
-hash = "1373928fd5b924c02538b74722924ba84aa6090238a21eafb4c94e745711fd85"
-
-[[files]]
 file = "hysteria-shaders.pw.toml"
 hash = "1841c267e627188275feb877ff1a7a726ed1ecb329a011e4441bbdebe47143e2"
 metafile = true
@@ -4804,11 +4804,6 @@ hash = "04aae524d364de0ec8ac66db6eaff094b9c9b9d69e5de89f11acb2a00ce35261"
 metafile = true
 
 [[files]]
-file = "mods/aquamirae-nouveau.pw.toml"
-hash = "21cce2d8efd622c7e070e35f608c19e622d7998a42262cfa8e3a33ba807d88a5"
-metafile = true
-
-[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "5e9edd1fd2395f14a0c8a4acbdbdd61e1047be1f0033deb3140d2ce0d093e9d8"
 metafile = true
@@ -4941,11 +4936,6 @@ metafile = true
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "79592259e6f79f078bc8a8cf373682dc4c8b4b7b0ac743fa26509aa4da8c70d2"
-metafile = true
-
-[[files]]
-file = "mods/blue-skies-x-farmers-delight-compat.pw.toml"
-hash = "c35b9d01a5bc4346ad8e1e9f72b2014c5baa82122ce73376db15c7fc8b6fd22d"
 metafile = true
 
 [[files]]
@@ -5809,6 +5799,11 @@ hash = "eb57fdea16391c1092153574438654d0afd6752f17b7762af4f2782d82cb1016"
 metafile = true
 
 [[files]]
+file = "mods/legendary-tabs.pw.toml"
+hash = "bac373c127181c88e390999801baeb497ca18bdab3219f5dbe0cf82a82db2c4a"
+metafile = true
+
+[[files]]
 file = "mods/lendercataclysm.pw.toml"
 hash = "fbf967b492d575d65f066941652400dc32b998a16ac477a4b8f0efc2f681296a"
 metafile = true
@@ -5951,11 +5946,6 @@ metafile = true
 [[files]]
 file = "mods/medieval-buildings.pw.toml"
 hash = "efa146ae6c38c772de1f15f9f0d62a01ed08a024f9f6a334abda1795504109b9"
-metafile = true
-
-[[files]]
-file = "mods/medieval-paintings.pw.toml"
-hash = "cb759c627b6103729bc2f68e58055235404ee10f22b3b0224476d8a88310ea8b"
 metafile = true
 
 [[files]]
@@ -6344,8 +6334,8 @@ hash = "fa3c0a19b839ec89df408368ae4886ffa36179c1973335ce7cd4654f2fa842ca"
 metafile = true
 
 [[files]]
-file = "mods/reliquified-artifacts.pw.toml"
-hash = "8cb6145cf9efd3c8dbe80ae791f033312063200ea0cb45b7aa112de04163c093"
+file = "mods/resource-pack-overrides.pw.toml"
+hash = "da5f20f5a128e6a8a4fd09382986737edad311803106ca45e0a5dc4b97d2565b"
 metafile = true
 
 [[files]]
@@ -6396,6 +6386,11 @@ metafile = true
 [[files]]
 file = "mods/sawmill.pw.toml"
 hash = "bb95a32619692b7074269503239bc30b7409fd30bd496895fff437b6634d1599"
+metafile = true
+
+[[files]]
+file = "mods/scholar.pw.toml"
+hash = "f90c2846676fd6c5d7fcafddbbd24848fdbd5f19a648e3613c197a11bb915d9f"
 metafile = true
 
 [[files]]
@@ -6485,12 +6480,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "3a1426f78c9878adef905f47f24ded781993fa7ff34a1ce8ed9d5fe7c238dbe7"
+hash = "083c82131c5d1fb03b86557ea966cef59e5639eeacfd7e0725deb4ed9db601c9"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "aa0c86ca85d049ef9b22ba6c6b7999bbd037e5aa2419728f7b4bce01cac2bb19"
+hash = "abd530be90a1595d5d741811bc472cf5054f0b1f034be3482c38416b40b1f750"
 metafile = true
 
 [[files]]
@@ -6501,6 +6496,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
 hash = "e7a4d891d2af310cd34ec89235490605734361194e4b2752f97f632080838ae7"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-tab.pw.toml"
+hash = "ca40f30ae9f68bba4233149f0dccc3612b3387bfa61750243a4269e1cbb386ed"
 metafile = true
 
 [[files]]
@@ -6521,11 +6521,6 @@ metafile = true
 [[files]]
 file = "mods/spider-overhaul.pw.toml"
 hash = "b9c311e97c385b7b5ee2c8688fb2c0671da1549e91985bc58bcc0bace7dec7d6"
-metafile = true
-
-[[files]]
-file = "mods/starlight-forge.pw.toml"
-hash = "348f844432259e19f3098ac6b47be813611ee324786f276d9d231781c094db90"
 metafile = true
 
 [[files]]
@@ -6838,6 +6833,21 @@ file = "resourcepacks/Quark Programmer Art.zip"
 hash = "41cb720cf256a12ea247b2f38068b363aa5b1675470c4b5aa66850701a78bc4d"
 
 [[files]]
+file = "resourcepacks/fa-player-extension.pw.toml"
+hash = "fa1d7ba075806a4650ed488c13d5f0f8debfdb5b248edb0fc428ce2859baf728"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-player-compats.pw.toml"
+hash = "1832ecc24203db8461c263a717dd09f09d754fbd28900372607ea98dd2dc891e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/just-expressions.pw.toml"
+hash = "8b43b79582470b83eb8048a186b229d3c52a0e45a782a31873b6bd663489b001"
+metafile = true
+
+[[files]]
 file = "server-icon.pw.toml"
 hash = "f4f669fe2e7f5ba4e26ff9dea630004709de833b66e4ff216ce70ead23dddf4b"
 metafile = true
@@ -6846,6 +6856,10 @@ metafile = true
 file = "server.properties.pw.toml"
 hash = "bcff8cded090d77a2dcc5ed2d8988b7bdafd35f5415761dfe792cfdbc0849c15"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "1373928fd5b924c02538b74722924ba84aa6090238a21eafb4c94e745711fd85"
 
 [[files]]
 file = "sildurs-vibrant-shaders.pw.toml"

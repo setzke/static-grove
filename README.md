@@ -7,7 +7,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.0.0-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.0-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -17,8 +17,29 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 
 ### Dec 25, 2026
+`dev` **v0.1.0**  
+*Mods & Resource Packs:*
+* Removed mod `Starlight`
+* Removed mod `RAR compat`
+* Removed the disabled mod `Blue Skies x Farmer's Delight Compat`
+* Removed the disabled mod `Medieval Paintings`
+* Removed the disabled mod `Aquamirae & Nouveau`
+* Added mod [Legendary Tabs](https://www.curseforge.com/minecraft/mc-mods/legendary-tabs)
+* Added mod [Sophisticated Tabs](https://www.curseforge.com/minecraft/mc-mods/sophisticated-tab)
+* Updated mod `Sophisticated Backpacks`
+* Added mod [Scholar](https://www.curseforge.com/minecraft/mc-mods/scholar)
+* Added rp [Just Expressions](https://www.curseforge.com/minecraft/texture-packs/just-expressions)
+* Added rp [Fresh Animations: Player Extension](https://www.curseforge.com/minecraft/texture-packs/fa-player-extension)
+* Added rp [Fresh Animations: Player Compats](https://www.curseforge.com/minecraft/texture-packs/fresh-animations-player-compats)
+* Added mod [Resource Pack Overrides](https://www.curseforge.com/minecraft/mc-mods/resource-pack-overrides)
+
+*Settings:*
+* Forced activation of new resource packs. (Lock to be removed in next update if needed)
+* Changed `jei` default to hide item list until searching
+* Enabled Dynamic Resources via `modernfix`
+
 `dev` **v0.0.0**
-* Reset to [Static Grove 12-16 update](https://www.curseforge.com/minecraft/modpacks/static-grove/files/10361862).
+* Reset to [Static Grove 12-16 update](https://www.curseforge.com/minecraft/modpacks/static-grove/files/10361862)
 
 
 <details>
