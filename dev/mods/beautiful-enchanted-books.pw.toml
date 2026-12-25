@@ -1,6 +1,6 @@
-name = "Beautiful Enchanted Books [MOD EDITION] | 6.0 UPDATE!"
+name = "Beautiful Enchanted Books [MOD EDITION] | 7.0 UPDATE!"
 filename = "BEB-Forge-1.20.1-6.0.0.jar"
-side = "client"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -7,7 +7,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.4-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.0.0-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -16,14 +16,17 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 ## Changelog
 
 
-
-### Dec 16, 2026
-`dev` **v0.1.5**
-* ➕ konkrete
+### Dec 25, 2026
+`dev` **v0.0.0**
+* Reset to [Static Grove 12-16 update](https://www.curseforge.com/minecraft/modpacks/static-grove/files/10361862).
 
 
 <details>
 <summary>Older Updates</summary>
+
+### Dec 16, 2026
+`dev` **v0.1.5**
+* ➕ konkrete
 
 ### Dec 15, 2026
 `dev` **v0.1.4**

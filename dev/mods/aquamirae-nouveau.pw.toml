@@ -11,3 +11,6 @@ mode = "metadata:curseforge"
 [update.curseforge]
 file-id = 9470031
 project-id = 1767657
+
+[option]
+optional = true

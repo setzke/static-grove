@@ -1,6 +1,6 @@
 name = "Oculus"
 filename = "oculus-mc1.20.1-1.8.0.jar"
-side = "client"
+side = "both"
 
 [download]
 hash-format = "sha1"

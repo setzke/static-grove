@@ -1,7 +1,7 @@
 
 [appearance]
 	#Allowed Values: SELECTION_SCREEN, MODERN, FANTASY
-	newWorldSkinType = "SELECTION_SCREEN"
+	newWorldSkinType = "FANTASY"
 	customVillagerSkins = true
 	customIllagerSkins = true
 	customWitchSkin = true

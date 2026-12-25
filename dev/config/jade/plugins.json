@@ -51,6 +51,11 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "treechop": {
+    "plugin": true,
+    "show_tree_block_counts": true,
+    "show_num_chops_remaining": true
+  },
   "mekanismcovers": {
     "cover_component": true
   },
@@ -66,12 +71,6 @@
     "adventure": true,
     "ench": true,
     "spawner": true
-  },
-  "adorablehamsterpets": {
-    "hamster_debug_info": true,
-    "hamster_bed_info": true,
-    "wild_bush_tooltips": true,
-    "hamster_genetics": true
   },
   "balm": {
     "jade": true
@@ -104,13 +103,6 @@
   },
   "supplementaries": {
     "hat_stand": true
-  },
-  "dynamictrees": {
-    "rooty_water": true,
-    "pod": true,
-    "fruit": true,
-    "rooty": true,
-    "branch": true
   },
   "corpse": {
     "corpse": true

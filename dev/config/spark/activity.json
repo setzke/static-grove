@@ -1,0 +1,28 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Neo_Loves_Syd",
+      "uniqueId": "2ade526a-0268-4a78-850d-68acf4ef2752"
+    },
+    "time": 1797443394104,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/4U2IyliE5e"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Neo_Loves_Syd",
+      "uniqueId": "2ade526a-0268-4a78-850d-68acf4ef2752"
+    },
+    "time": 1797442459539,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/vpMpVFc64p"
+    }
+  }
+]
