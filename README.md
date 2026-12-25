@@ -17,6 +17,10 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 
 ### Dec 25, 2026
+`dev` **v0.1.1**
+* Added mod [Entity Player Compat](https://www.curseforge.com/minecraft/mc-mods/entity-player-compat)
+* Added mod [Subtle Effects](https://www.curseforge.com/minecraft/mc-mods/subtle-effects)
+
 `dev` **v0.1.0**  
 *Mods & Resource Packs:*
 * Removed mod `Starlight`

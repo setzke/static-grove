@@ -5369,6 +5369,11 @@ hash = "c533a431921011929ba9d9b1e5ac9eb402716648a0e29749ec392c0670877c11"
 metafile = true
 
 [[files]]
+file = "mods/entity-player-compat.pw.toml"
+hash = "876b709066fef016cd26d87731ce35a57562c73bf26f10516941e3f88e2b9d42"
+metafile = true
+
+[[files]]
 file = "mods/entity-texture-features-fabric.pw.toml"
 hash = "088fa373a71085cca0369a64939bf37de87a882d3e7b3aac7820fcdbdb8a149c"
 metafile = true
@@ -6531,6 +6536,11 @@ metafile = true
 [[files]]
 file = "mods/structure-gel-api.pw.toml"
 hash = "5dfd5e42573659ad84a5d870082aae38aaa8469aba2655e5b2cb14de4ca4cbdd"
+metafile = true
+
+[[files]]
+file = "mods/subtle-effects.pw.toml"
+hash = "acf288f04d7a0b38254861b0f85353e3b4840ea2f259015535460d6e61d5fa32"
 metafile = true
 
 [[files]]
