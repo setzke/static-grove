@@ -1,6 +1,6 @@
 name = "Just Expressions"
 filename = "JustExpressions_v1.2.1.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

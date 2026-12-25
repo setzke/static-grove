@@ -3990,7 +3990,7 @@ hash = "2cd7703fed50287ff6456d8b317f7117941115a10826be774fda776f6551ea38"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "751730507e733162a61064300f0f7bcb9f1500d4a33bb9ca9c9a15c119c6bccf"
+hash = "bd490e1284d19764616f91abeecd07a5dbbfabdc7b3582bf6292830e726a6194"
 
 [[files]]
 file = "config/ribbits-forge-1_20_1.toml"
