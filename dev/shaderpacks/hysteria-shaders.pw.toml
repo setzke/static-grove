@@ -1,6 +1,6 @@
 name = "👻 Hysteria Shaders"
 filename = "Hysteria-Shaders-Universal-v1.2.2.zip"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

@@ -7,7 +7,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ### Downloads
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.0-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.2-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -15,8 +15,50 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ## Changelog
 
-
 ### Dec 25, 2026
+`dev` **v0.1.2**
+* moved shaders from root to `shaderpacks/`, marked client-only
+<details>
+<summary>Shader list</summary>
+
+* bliss-shader  
+* complementary-reimagined  
+* complementary-unbound  
+* hysteria-shaders  
+* sildurs-vibrant-shaders  
+* solas-shader  
+</details>
+
+* marked 23 mods client-only
+<details>
+<summary>Mod list</summary>
+
+* better-fog
+* better-fps-render-distance
+* chloride
+* continuity
+* entity-model-features
+* entity-texture-features-fabric
+* entityculling
+* farsight
+* fusion-connected-textures
+* immediatelyfast
+* item-borders
+* keybind-bundles
+* loot-beams
+* mouse-tweaks
+* not-enough-animations
+* oculus
+* overflowing-bars
+* overloaded-armor-bar
+* presence-footsteps-forge
+* resource-pack-overrides
+* simply-tooltips
+* skin-layers-3d
+* sodium-options-api
+</details>
+
+
 `dev` **v0.1.1**
 * Added mod [Entity Player Compat](https://www.curseforge.com/minecraft/mc-mods/entity-player-compat)
 * Added mod [Subtle Effects](https://www.curseforge.com/minecraft/mc-mods/subtle-effects)

@@ -1,6 +1,6 @@
 name = "(Sodium) Chloride"
 filename = "chloride-FORGE-mc1.20.1-v2.0.2.jar"
-side = "both"
+side = "client"
 
 [download]
 hash-format = "sha1"

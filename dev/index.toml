@@ -1,21 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "bliss-shader.pw.toml"
-hash = "f27ca42de7b92a90cf387dbed38bbdb33013201a7cf5b2723a9830b3120634e0"
-metafile = true
-
-[[files]]
-file = "complementary-reimagined.pw.toml"
-hash = "e3adb0f855d10fe80ab6315b1fd22608329d174ad6eca67f8146b409b18b8c11"
-metafile = true
-
-[[files]]
-file = "complementary-unbound.pw.toml"
-hash = "581a16be52cc14f4d2ef8928eebf78655576ba13f094bb42da0a22a858d6ab7c"
-metafile = true
-
-[[files]]
 file = "config/GoGSpellsConfig.toml"
 hash = "b08dbbc5b03f0474f57c7d4a06e30f989964e01710a23ed5d28d35a341ddab6d"
 
@@ -4660,11 +4645,6 @@ file = "config/zeta-common.toml"
 hash = "684816927033626b990f8e277a43c0e24f6ef650cb38f9fee935f974fffd7392"
 
 [[files]]
-file = "hysteria-shaders.pw.toml"
-hash = "1841c267e627188275feb877ff1a7a726ed1ecb329a011e4441bbdebe47143e2"
-metafile = true
-
-[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
@@ -4895,12 +4875,12 @@ metafile = true
 
 [[files]]
 file = "mods/better-fog.pw.toml"
-hash = "99abb9d34a00cdee6f5ed02f38e62639cb87de2ca8046432c59ec84d885ff1b3"
+hash = "45632e4b76578206125db41d4931846105ee29808deb47b31bae85c676752118"
 metafile = true
 
 [[files]]
 file = "mods/better-fps-render-distance.pw.toml"
-hash = "8794d3e79115fbc91ef2e3603224ac7b77a7cf816fec3043346bccca780f1f5b"
+hash = "157e0cba050260c5517c6e5fb26e55fe60f2524135e4db38bb69a01966908b88"
 metafile = true
 
 [[files]]
@@ -4995,7 +4975,7 @@ metafile = true
 
 [[files]]
 file = "mods/chloride.pw.toml"
-hash = "5467f82e04f24299e1950dac2dac334c566a1c9bb27387ee4d651eeb1bce3fcb"
+hash = "e20b1662a7a906388609ff4edc66ae9fccc46bb584759a5472300d62a45f9b1c"
 metafile = true
 
 [[files]]
@@ -5055,7 +5035,7 @@ metafile = true
 
 [[files]]
 file = "mods/continuity.pw.toml"
-hash = "e9cfb7374590ca30ace54658e4196c6b2f3883b89fdaa4c2cfb124da37021a55"
+hash = "0ae05b496f582f03894fb79df446c32fb4358e12114850e5227901243f4c53f7"
 metafile = true
 
 [[files]]
@@ -5365,7 +5345,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "c533a431921011929ba9d9b1e5ac9eb402716648a0e29749ec392c0670877c11"
+hash = "6007d0e104b02cb687438df031bf28e45a24189acafa0b9b2696b893b185bd57"
 metafile = true
 
 [[files]]
@@ -5375,12 +5355,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-fabric.pw.toml"
-hash = "088fa373a71085cca0369a64939bf37de87a882d3e7b3aac7820fcdbdb8a149c"
+hash = "098ec49cc1f557c2541557a3e251df920635ffb88dd185f4bc9d55e1f19710a9"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "efbd15f1e87169f41f33890a690fa40851060fa4e5981409e4e24e6c379d24f6"
+hash = "b244849c0635a722f067940381bd5d515bed8b003ee10d28122d784160764b78"
 metafile = true
 
 [[files]]
@@ -5435,7 +5415,7 @@ metafile = true
 
 [[files]]
 file = "mods/farsight.pw.toml"
-hash = "e7dffd117f00f91f34c5d4722c05f5b1ed70c46b63514ec038ab1fce8a233198"
+hash = "745d4fd379fcad3e86953e60bf77a789c39234b0b5774a08cd7059089cbfeead"
 metafile = true
 
 [[files]]
@@ -5545,7 +5525,7 @@ metafile = true
 
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
-hash = "afdd446c9508667572f3bd77c1610c3a36dec4440c994eed2d169f6675699d6c"
+hash = "8810b144dee0007f0458308e8b718551b6d2ae3e387e8626db9b908e8b411305"
 metafile = true
 
 [[files]]
@@ -5670,7 +5650,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "88396b3f04853c2cab8b7932757a3020aa8b1d266e7ee69a2b208908d3a44ada"
+hash = "e339ce21a2fcda8c6bdd7183edc37bb1c6e85a1c5a59eca26cbfb7a1b37dd548"
 metafile = true
 
 [[files]]
@@ -5745,7 +5725,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-borders.pw.toml"
-hash = "1be8443ff17db60170347dd46ab54bd809508030e5dc050e230b49c15ec3e850"
+hash = "175953670aa8af658a60be96577eac7202cbef7b01c4d8b7689d100a46f327bc"
 metafile = true
 
 [[files]]
@@ -5770,7 +5750,7 @@ metafile = true
 
 [[files]]
 file = "mods/keybind-bundles.pw.toml"
-hash = "034352126ec9783e349efd773f33507f2c75ee0c6f1c9e53c4b38e46607dddcf"
+hash = "7494eef1debc4f3ffa29e65398d067ddccc24d995f61a0fed21fbce66778dae5"
 metafile = true
 
 [[files]]
@@ -5830,7 +5810,7 @@ metafile = true
 
 [[files]]
 file = "mods/loot-beams.pw.toml"
-hash = "2591b640a80eb4cfbcadfa20ac748d3f683844ab66b69f4744d645c3a3ed9f8a"
+hash = "2e809358b613687328446e37faf0e102583b77d719856fc20324de1da4ba4bcd"
 metafile = true
 
 [[files]]
@@ -6080,7 +6060,7 @@ metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "e72f73611904e14d915418f0e3c6cb483cdc600e211375c2eceb393fec5b80f1"
+hash = "c17b9de2050b52f12368cea16836e8c6ac43be9683b2fc4755a9b3d4a60fa67b"
 metafile = true
 
 [[files]]
@@ -6130,7 +6110,7 @@ metafile = true
 
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
-hash = "1189f71314a0884c57900b99cb37547c6bbf274702e624f371c77b88860f0dbc"
+hash = "e7ee5d917a1c22c2954086ddbcb5c664d3f530575e9901ef716e2dc07437c7c2"
 metafile = true
 
 [[files]]
@@ -6140,7 +6120,7 @@ metafile = true
 
 [[files]]
 file = "mods/oculus.pw.toml"
-hash = "5ef885f9912ff6aa73db254b63a3cd22520f06261bc3c38e7c92f449806a9044"
+hash = "200f79b635a087841698c85ac7028f0a1fac2cc4ffae1d59ff3f07a94abfe70e"
 metafile = true
 
 [[files]]
@@ -6175,12 +6155,12 @@ metafile = true
 
 [[files]]
 file = "mods/overflowing-bars.pw.toml"
-hash = "460172a12bf51c500547b3b961785d8e036ce5e6f0318d6d20dad8d69deeae1b"
+hash = "4c1f6dcff3caee73a2f4059d4ccc3fda792cfffcde94329b2d4a390e2fc6ec45"
 metafile = true
 
 [[files]]
 file = "mods/overloaded-armor-bar.pw.toml"
-hash = "65ba55b95c910d696029b5e1c735241062ea80d5bad76e22e9e79697279cde30"
+hash = "aa616bb0a97132b6f1b1144963dc74f046741669d349dc1c2e5648315931a249"
 metafile = true
 
 [[files]]
@@ -6250,7 +6230,7 @@ metafile = true
 
 [[files]]
 file = "mods/presence-footsteps-forge.pw.toml"
-hash = "fc6fbe4edaef15637092d30600743dec1bc9bf6055f71a5ff026df108fa2b532"
+hash = "7cc7116fee8b525e93630dc9a4d79b5a6f0ae07434cad71280fad75224442502"
 metafile = true
 
 [[files]]
@@ -6340,7 +6320,7 @@ metafile = true
 
 [[files]]
 file = "mods/resource-pack-overrides.pw.toml"
-hash = "da5f20f5a128e6a8a4fd09382986737edad311803106ca45e0a5dc4b97d2565b"
+hash = "7263ae882ea3c6cd9410194b9c37f821d0b393642c50d356ebc02e4ea92c0ea1"
 metafile = true
 
 [[files]]
@@ -6445,7 +6425,7 @@ metafile = true
 
 [[files]]
 file = "mods/simply-tooltips.pw.toml"
-hash = "60c59e7cfc6f8c29f13a674fd227688d76c81655c62c2926c0a3863a9711e597"
+hash = "edd90cf540728fb2af53b9c7e7bdd73d95cdbcd6a8c0bd6d4582d4738cf9a524"
 metafile = true
 
 [[files]]
@@ -6455,7 +6435,7 @@ metafile = true
 
 [[files]]
 file = "mods/skin-layers-3d.pw.toml"
-hash = "3240b7586c328d4494041cf6e04f17cc6a0cdb6ff3886f80d0e0709aaace382a"
+hash = "9b8ecae8d7283b2bf034315e1e66e73ec6450c9e51216d69ad55fa52ea926da5"
 metafile = true
 
 [[files]]
@@ -6475,7 +6455,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-options-api.pw.toml"
-hash = "5240c62752415b5d66d4beffec4fe98c253eba8ebcbb2a5c1097fc3ad3de0b00"
+hash = "bec4fd7f9b90e9040786e31d14bf4af7fb42fce842b9f5acfdd0821c973ecb82"
 metafile = true
 
 [[files]]
@@ -6872,11 +6852,31 @@ file = "servers.dat"
 hash = "1373928fd5b924c02538b74722924ba84aa6090238a21eafb4c94e745711fd85"
 
 [[files]]
-file = "sildurs-vibrant-shaders.pw.toml"
-hash = "f9c48453be6131136ef987aa56b95e11c6ec3813ea997a84b6b0f231eacb8d37"
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "960ff0bf24fac909dd6c99fc7a3630d833c21937c07f2c713c8b43ba308185bc"
 metafile = true
 
 [[files]]
-file = "solas-shader.pw.toml"
-hash = "96dff3b00d44995d7e4515ea41280f1ac02bd87d73e8a38bba62b864a76e3229"
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "9f6038c878121e4c49ccc1494c3f8e9f999614e089207263c9920ce5bb94cc1b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "aac46be3bcf68c96a60f274e389be639af700d66ebf32d2b2b931c5287ddc9cd"
+metafile = true
+
+[[files]]
+file = "shaderpacks/hysteria-shaders.pw.toml"
+hash = "979e9372ca572a0bf820e7fdc05b0924dba0f2ddb60d10d30c3e5fab13a15fc2"
+metafile = true
+
+[[files]]
+file = "shaderpacks/sildurs-vibrant-shaders.pw.toml"
+hash = "e801428623f6cae71313e9877cc1acecd994e389aef67fd9e7b679b122683c65"
+metafile = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "f8b3abc5b425f9c1fb1cdeb81e5119ae20212239d2bf20848d89e99cb5a61973"
 metafile = true
