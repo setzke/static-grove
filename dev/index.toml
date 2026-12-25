@@ -6824,17 +6824,17 @@ hash = "41cb720cf256a12ea247b2f38068b363aa5b1675470c4b5aa66850701a78bc4d"
 
 [[files]]
 file = "resourcepacks/fa-player-extension.pw.toml"
-hash = "fa1d7ba075806a4650ed488c13d5f0f8debfdb5b248edb0fc428ce2859baf728"
+hash = "79c937bc233993d9498950669f594a6a81e8ccd84f80251487d881dcd827880f"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-player-compats.pw.toml"
-hash = "1832ecc24203db8461c263a717dd09f09d754fbd28900372607ea98dd2dc891e"
+hash = "3772a1abae23b66918400c98bdab4f4b0193e57a602cbcbb8096bc67cade7320"
 metafile = true
 
 [[files]]
 file = "resourcepacks/just-expressions.pw.toml"
-hash = "8b43b79582470b83eb8048a186b229d3c52a0e45a782a31873b6bd663489b001"
+hash = "11366386d00f8e7d47d336ce817aaee6fd1b34bcee99f9354f3cd4f72b84d3de"
 metafile = true
 
 [[files]]
