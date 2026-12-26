@@ -11,7 +11,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 ### Downloads
 
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.3-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v0.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v0.1.4-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -22,7 +22,11 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 ## Changelog
 
 ### Dec 25, 2026
-`dev` **v0.1.3**
+`dev` **v0.1.4**
+* Added mod [ClipShot: Screenshot to Clipboard](https://www.curseforge.com/minecraft/mc-mods/clipshot-screenshot-to-clipboard)
+* ~~Fixed~~ Tweaked `Resource Pack Overrides` settings again
+
+`dev` **v0.1.34**
 * Fixed `Resource Pack Overrides` settings
 * Changed resource packs to be client-only
 

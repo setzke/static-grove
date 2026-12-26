@@ -1,0 +1,13 @@
+name = "ClipShot: Screenshot to Clipboard"
+filename = "clipshot-forge-1.0.1-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa0dfd374f5f94617775d24e83abdc1d29656441"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10495656
+project-id = 1864084

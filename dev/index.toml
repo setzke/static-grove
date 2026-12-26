@@ -3990,7 +3990,7 @@ hash = "2cd7703fed50287ff6456d8b317f7117941115a10826be774fda776f6551ea38"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "bd490e1284d19764616f91abeecd07a5dbbfabdc7b3582bf6292830e726a6194"
+hash = "23ccefb739347aaf25107ec9357a471c59d87e5e287d2f4ef510d0f55c9fd447"
 
 [[files]]
 file = "config/ribbits-forge-1_20_1.toml"
@@ -4994,6 +4994,11 @@ hash = "5a4b03567f23fe0aac7806bd7cc9734138bf5fc098e98c1bb552d5b288bef258"
 metafile = true
 
 [[files]]
+file = "mods/clipshot-screenshot-to-clipboard.pw.toml"
+hash = "bbe80763f1d263c4eebaf509cfc32a7ab056dea1579ab4a22457901d4f39a2e5"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "96204145e12506e0625d8b9bfa05aad54e9a62fd511bae39f0d57fcb5e39f4cc"
 metafile = true
@@ -5324,6 +5329,31 @@ hash = "8eccc2cb1d8b4e9de96ac7268ddcff1f1782905368e2fcc74a78d5591d323fca"
 metafile = true
 
 [[files]]
+file = "mods/emf-compat-better-combat.pw.toml"
+hash = "461c493a3d10a0a3694ad9f41733403ee9d9bf940ce5fb986295e14954ee4f3d"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-carry-on.pw.toml"
+hash = "f178bbde15b49b5a29f38f2eace013e3e219bf8ec52f3a78b2bde22e5d29ebb3"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-core.pw.toml"
+hash = "8c1d69d7503128de53982d865372c58c5a5dbc1d82856ba6713c7e47a6d00cbc"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-gliders.pw.toml"
+hash = "e5e3d031faa1679f172aec4767a45fcf2a00f2a3dac393cb1af123ce695bb918"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-irons-spells-n-spellbooks.pw.toml"
+hash = "e382d85e264b72992f3964b242563a69e32b5e466cd7fc9aef79613e81c25379"
+metafile = true
+
+[[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "e4c69a3551a4343fc76fb135266aecac0042863693f04d2c58a26c71b6e988d9"
 metafile = true
@@ -5346,11 +5376,6 @@ metafile = true
 [[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "6007d0e104b02cb687438df031bf28e45a24189acafa0b9b2696b893b185bd57"
-metafile = true
-
-[[files]]
-file = "mods/entity-player-compat.pw.toml"
-hash = "876b709066fef016cd26d87731ce35a57562c73bf26f10516941e3f88e2b9d42"
 metafile = true
 
 [[files]]
@@ -6586,6 +6611,11 @@ metafile = true
 [[files]]
 file = "mods/torchmaster.pw.toml"
 hash = "51e82d9320effbd610ccfe4571c048c7d0f9c98362b9884faabfaa6f63aa9737"
+metafile = true
+
+[[files]]
+file = "mods/touch-and-motion.pw.toml"
+hash = "c55323f156efd6ed8a3aca0ad369b1704f9365f907dbfb1e42e77c0d757d0b45"
 metafile = true
 
 [[files]]
