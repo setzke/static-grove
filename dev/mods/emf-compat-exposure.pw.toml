@@ -1,0 +1,13 @@
+name = "EMF Compat: Exposure"
+filename = "emf_compat_exposure_forge_1.20.1_1.0.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "144536e1af68bd0569310e349afe0038a28a446c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9524691
+project-id = 1629285

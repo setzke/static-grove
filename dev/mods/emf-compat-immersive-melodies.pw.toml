@@ -1,0 +1,13 @@
+name = "EMF Compat: Immersive Melodies"
+filename = "emf_compat_immersive_melodies_forge_1.20.1_1.2.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2b1927411acd505b27877bdfb86776069a43d473"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9205882
+project-id = 1605177

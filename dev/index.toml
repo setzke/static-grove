@@ -3842,7 +3842,7 @@ hash = "758a22a2f6da3e0ef0799503340d5c3428fe47dff44bdd91dbcbb5fde805ac69"
 
 [[files]]
 file = "config/notenoughanimations.json"
-hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
+hash = "63547d7a309ef5ce223dc7028ba7ab7a4e5d3d3f7479c6590be83a808b6de5f9"
 
 [[files]]
 file = "config/oculus.properties"
@@ -5344,13 +5344,43 @@ hash = "8c1d69d7503128de53982d865372c58c5a5dbc1d82856ba6713c7e47a6d00cbc"
 metafile = true
 
 [[files]]
+file = "mods/emf-compat-create.pw.toml"
+hash = "dccb84575f341f9271a93037971d0c3e467bbe10155a7d77b6f1879a4e11904c"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-exposure.pw.toml"
+hash = "828f80e7567362e2065d76464498a9f10c6fce580e8fbbf0fb0c10e593578124"
+metafile = true
+
+[[files]]
 file = "mods/emf-compat-gliders.pw.toml"
 hash = "e5e3d031faa1679f172aec4767a45fcf2a00f2a3dac393cb1af123ce695bb918"
 metafile = true
 
 [[files]]
+file = "mods/emf-compat-immersive-melodies.pw.toml"
+hash = "bb20a2b244856ffc434e1a21f4fceda653b05741b5c9cfe34feacb31eb403067"
+metafile = true
+
+[[files]]
 file = "mods/emf-compat-irons-spells-n-spellbooks.pw.toml"
 hash = "e382d85e264b72992f3964b242563a69e32b5e466cd7fc9aef79613e81c25379"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-not-enough-animations.pw.toml"
+hash = "e03167ae5dfc099e2ca6f563f739113e54f32e16ebbf24c1a6033c0a0a377070"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-quark.pw.toml"
+hash = "31149c08bce5b2071232b80e23a565d6e0702b861c14a018405ed884b59e1b50"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-supplementaries.pw.toml"
+hash = "6712b484392d31a157045704467c1d81ad99d2be43fc1a3daa2bc040444b7730"
 metafile = true
 
 [[files]]

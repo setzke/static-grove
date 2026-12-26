@@ -11,7 +11,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 ### Downloads
 
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.0-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.1-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -22,6 +22,17 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 ## Changelog
 
 ### Dec 25, 2026
+`dev` **v1.0.1**
+* Added mod [EMF Compat: Create](https://www.curseforge.com/minecraft/mc-mods/emf-compat-create)
+* Added mod [EMF Compat: Exposure](https://www.curseforge.com/minecraft/mc-mods/emf-compat-exposure)
+* Added mod [EMF Compat: Supplementaries](https://www.curseforge.com/minecraft/mc-mods/emf-compat-supplementaries)
+* Added mod [EMF Compat: Immersive Melodies](https://www.curseforge.com/minecraft/mc-mods/emf-compat-immersive-melodies)
+* Added mod [EMF Compat: Quark](https://www.curseforge.com/minecraft/mc-mods/emf-compat-quark)
+* Added mod [EMF Compat: Not Enough Animations](https://www.curseforge.com/minecraft/mc-mods/emf-compat-not-enough-animations)
+* Tweaked `Not Enough Animations` config per compat instructions
+* Added mod [MmmMmmMmmMmm (Target Dummy)](https://www.curseforge.com/minecraft/mc-mods/mmmmmmmmmmmm)
+
+
 `dev` **v1.0.0** -> `main`
 
 `dev` **v0.1.4**
