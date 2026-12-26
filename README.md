@@ -22,7 +22,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 ## Changelog
 
 ### Dec 25, 2026
-`dev` -> `main` **v1.0.0**
+`dev` **v1.0.0** -> `main`
 
 `dev` **v0.1.4**
 * Added mod [ClipShot: Screenshot to Clipboard](https://www.curseforge.com/minecraft/mc-mods/clipshot-screenshot-to-clipboard)
