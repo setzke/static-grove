@@ -1,0 +1,13 @@
+name = "Random Village Names"
+filename = "randomvillagenames-1.20.1-5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e8ee01b2fb242725108d9cb27300763763216224"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9276312
+project-id = 452299

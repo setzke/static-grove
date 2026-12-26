@@ -1,0 +1,13 @@
+name = "HexFlow"
+filename = "hexFlow-forge-1.20.1-0.7.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b1039cf50f1737080b8b7010d9c6641d19793d29"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8947799
+project-id = 1192840

@@ -1,0 +1,13 @@
+name = "Mekanism: Weapons"
+filename = "MekanismWeapons-1.20.1-4.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa5b96f2fab1f0d6bd110b0096e027da9001dc4b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8421962
+project-id = 929829

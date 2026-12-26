@@ -1,0 +1,431 @@
+
+[origins]
+
+	[origins."origins-classes:warrior"]
+		enabled = true
+		"origins-classes:more_attack_damage" = true
+		"origins-classes:less_shield_slowdown" = true
+
+	[origins."origins:elytrian"]
+		enabled = true
+		"origins:elytra" = true
+		"origins:launch_into_air" = true
+		"origins:aerial_combatant" = true
+		"origins:light_armor" = true
+		"origins:claustrophobia" = true
+		"origins:more_kinetic_damage" = true
+
+	[origins."rads_origin_mod:pixie"]
+		enabled = true
+		"rads_origin_mod:pixie_tag" = true
+		"rads_origin_mod:pixie_flight" = true
+		"rads_origin_mod:pixie_night_vision" = true
+		"rads_origin_mod:pixie_gifts" = true
+		"rads_origin_mod:pixie_heal" = true
+		"rads_origin_mod:pixie_tiny" = true
+		"rads_origin_mod:pixie_frail" = true
+		"rads_origin_mod:pixie_vegetarian" = true
+		"rads_origin_mod:pixie_iron" = true
+
+	[origins."rads_origin_mod:elf"]
+		enabled = true
+		"rads_origin_mod:elf_tag" = true
+		"rads_origin_mod:elf_night_vision" = true
+		"rads_origin_mod:elf_gifts" = true
+		"rads_origin_mod:elf_archer" = true
+		"rads_origin_mod:elf_snow" = true
+		"rads_origin_mod:elf_appetite" = true
+		"rads_origin_mod:elf_vegetarian" = true
+		"rads_origin_mod:elf_tall" = true
+		"rads_origin_mod:elf_iron" = true
+
+	[origins."rads_origin_mod:dwarf"]
+		enabled = true
+		"rads_origin_mod:dwarf_tag" = true
+		"rads_origin_mod:dwarf_hands" = true
+		"rads_origin_mod:dwarf_sturdy" = true
+		"rads_origin_mod:dwarf_small" = true
+		"rads_origin_mod:dwarf_carnivore" = true
+
+	[origins."origins-classes:explorer"]
+		enabled = true
+		"origins-classes:explorer_kit" = true
+		"origins-classes:no_sprint_exhaustion" = true
+
+	[origins."origins-classes:rancher"]
+		enabled = true
+		"origins-classes:twin_breeding" = true
+		"origins-classes:more_animal_loot" = true
+
+	[origins."origins:blazeborn"]
+		enabled = true
+		"origins:fire_immunity" = true
+		"origins:nether_spawn" = true
+		"origins:burning_wrath" = true
+		"origins:hotblooded" = true
+		"origins:water_vulnerability" = true
+		"origins:flame_particles" = true
+		"origins:damage_from_snowballs" = true
+		"origins:damage_from_potions" = true
+
+	[origins."origins-classes:farmer"]
+		enabled = true
+		"origins-classes:more_crop_drops" = true
+		"origins-classes:better_bone_meal" = true
+
+	[origins."deepwoken_origins:gremor"]
+		enabled = true
+		"deepwoken_origins:gremor/fiststyle" = true
+		"deepwoken_origins:gremor/navae" = true
+
+	[origins."origins-classes:miner"]
+		enabled = true
+		"origins-classes:more_stone_break_speed" = true
+		"origins-classes:no_mining_exhaustion" = true
+
+	[origins."rads_origin_mod:evoker"]
+		enabled = true
+		"rads_origin_mod:evoker_tag" = true
+		"rads_origin_mod:summon_vexes" = true
+		"rads_origin_mod:summon_illusioner" = true
+		"rads_origin_mod:evoker_fangs" = true
+		"rads_origin_mod:evoker_allies" = true
+		"rads_origin_mod:evoker_recruit" = true
+		"rads_origin_mod:evoker_outcast" = true
+		"rads_origin_mod:evoker_frail" = true
+
+	[origins."land_chidori:land_chidori"]
+		enabled = true
+		"land_chidori:tall_land_chidori" = true
+		"land_chidori:strong_arms_land_chidori" = true
+		"land_chidori:strong_arms_break_speed_land_chidori" = true
+		"land_chidori:inventory_land_chidori" = true
+		"land_chidori:prevent_sprint_land_chidori" = true
+		"land_chidori:fall_immunity_land_chidori" = true
+		"land_chidori:extra_reach_land_chidori" = true
+		"land_chidori:launch_into_air_land_chidori" = true
+		"land_chidori:natural_armor_land_chidori" = true
+		"land_chidori:slow_attack_land_chidori" = true
+		"land_chidori:slow_speed_land_chidori" = true
+		"land_chidori:max_health_land_chidori" = true
+		"land_chidori:no_ranged_land_chidori" = true
+		"land_chidori:particle_land_chidori" = true
+		"land_chidori:recipe_land_chidori" = true
+
+	[origins."deepwoken_origins:adret"]
+		enabled = true
+		"deepwoken_origins:adret/maudet" = true
+		"deepwoken_origins:adret/reputation" = true
+
+	[origins."origins-classes:cook"]
+		enabled = true
+		"origins-classes:better_crafted_food" = true
+		"origins-classes:more_smoker_xp" = true
+
+	[origins."rads_origin_mod:quantum_jumper"]
+		enabled = true
+		"rads_origin_mod:quantum_tag" = true
+		"rads_origin_mod:quantum_jump" = true
+		"rads_origin_mod:quantum_world" = true
+		"rads_origin_mod:quantum_cost" = true
+
+	[origins."witchorigins:witch_of_the_waves"]
+		enabled = true
+		"witchorigins:witch_of_the_waves/ocean_mana" = true
+		"witchorigins:witch_of_the_waves/tide_manipulation" = true
+		"witchorigins:witch_of_the_waves/boiling_ray" = true
+		"witchorigins:witch_of_the_waves/water_breathing" = true
+		"witchorigins:witch_of_the_waves/water_vision" = true
+		"witchorigins:witch_of_the_waves/fire_weakness" = true
+		"origins:aqua_affinity" = true
+		"origins:swim_speed" = true
+		"origins:like_water" = true
+		"origins:aquatic" = true
+
+	[origins."deepwoken_origins:etrean"]
+		enabled = true
+		"deepwoken_origins:etrean/molt" = true
+
+	[origins."origins-classes:blacksmith"]
+		enabled = true
+		"origins-classes:quality_equipment" = true
+		"origins-classes:efficient_repairs" = true
+
+	[origins."deepwoken_origins:primalvesp"]
+		enabled = true
+
+	[origins."origins-classes:rogue"]
+		enabled = true
+		"origins-classes:sneaky" = true
+		"origins-classes:stealth" = true
+		"origins-classes:stealth_core" = true
+
+	[origins."origins-classes:nitwit"]
+		enabled = true
+
+	[origins."origins:enderian"]
+		enabled = true
+		"origins:throw_ender_pearl" = true
+		"origins:water_vulnerability" = true
+		"origins:pumpkin_hate" = true
+		"origins:extra_reach" = true
+		"origins:ender_particles" = true
+		"origins:damage_from_potions" = true
+
+	[origins."origins:feline"]
+		enabled = true
+		"origins:fall_immunity" = true
+		"origins:sprint_jump" = true
+		"origins:velvet_paws" = true
+		"origins:nine_lives" = true
+		"origins:weak_arms" = true
+		"origins:scare_creepers" = true
+		"origins:cat_vision" = true
+
+	[origins."witchorigins:moon_witch"]
+		enabled = true
+		"witchorigins:moon_witch/moon_mana" = true
+		"witchorigins:moon_witch/night_vision" = true
+		"witchorigins:moon_witch/fall_damage_immunity" = true
+		"witchorigins:moon_witch/celestial_beam" = true
+		"witchorigins:moon_witch/flight" = true
+		"witchorigins:moon_witch/reduced_health" = true
+		"witchorigins:moon_witch/curse_of_the_sun" = true
+
+	[origins."origins:phantom"]
+		enabled = true
+		"origins:phantomize" = true
+		"origins:translucent" = true
+		"origins:phasing" = true
+		"origins:invisibility" = true
+		"origins:burn_in_daylight" = true
+		"origins:hunger_over_time" = true
+		"origins:fragile" = true
+		"origins:phantomize_overlay" = true
+
+	[origins."origins-classes:beastmaster"]
+		enabled = true
+		"origins-classes:tamed_animal_boost" = true
+		"origins-classes:tamed_potion_diffusal" = true
+
+	[origins."origins-classes:merchant"]
+		enabled = true
+		"origins-classes:trade_availability" = true
+		"origins-classes:rare_wandering_loot" = true
+
+	[origins."rads_origin_mod:nephilim"]
+		enabled = true
+		"rads_origin_mod:nephilim_tag" = true
+		"rads_origin_mod:nephilim_blood" = true
+		"rads_origin_mod:nephilim_giant" = true
+		"rads_origin_mod:nephilim_giant_info" = true
+		"rads_origin_mod:nephilim_carnivore" = true
+		"rads_origin_mod:nephilim_hunger" = true
+
+	[origins."witchorigins:flower_witch"]
+		enabled = true
+		"origins:weak_arms" = true
+		"witchorigins:flower_witch/flower_spells" = true
+		"witchorigins:flower_witch/dimension_and_biome_weakness" = true
+		"witchorigins:flower_witch/bonemeal_spell" = true
+
+	[origins."origins:avian"]
+		enabled = true
+		"origins:slow_falling" = true
+		"origins:fresh_air" = true
+		"origins:like_air" = true
+		"origins:tailwind" = true
+		"origins:lay_eggs" = true
+		"origins:vegetarian" = true
+
+	[origins."deepwoken_origins:capra"]
+		enabled = true
+		"deepwoken_origins:capra/ku" = true
+		"deepwoken_origins:capra/nemit" = true
+
+	[origins."witchorigins:sun_witch"]
+		enabled = true
+		"witchorigins:sun_witch/flight" = true
+		"witchorigins:moon_witch/fall_damage_immunity" = true
+		"witchorigins:moon_witch/reduced_health" = true
+		"witchorigins:sun_witch/curse_of_the_moon" = true
+		"witchorigins:sun_witch/sun_strength" = true
+		"witchorigins:sun_witch/sun_mana" = true
+
+	[origins."origins-classes:archer"]
+		enabled = true
+		"origins-classes:no_projectile_divergence" = true
+		"origins-classes:less_bow_slowdown" = true
+
+	[origins."deepwoken_origins:vesperian"]
+		enabled = true
+		"deepwoken_origins:vesperian/chitin" = true
+		"deepwoken_origins:vesperian/morefire" = true
+		"deepwoken_origins:vesperian/morepoison" = true
+
+	[origins."rads_origin_mod:ninja"]
+		enabled = true
+		"rads_origin_mod:ninja_tag" = true
+		"rads_origin_mod:ninja_swift" = true
+		"rads_origin_mod:ninja_landing" = true
+		"rads_origin_mod:ninja_smoke" = true
+		"rads_origin_mod:ninja_vanish" = true
+		"rads_origin_mod:ninja_backlash" = true
+		"rads_origin_mod:ninja_light_armor" = true
+		"rads_origin_mod:ninja_hunger" = true
+
+	[origins."air_chidori:air_chidori"]
+		enabled = true
+		"origins:fire_immunity" = true
+		"origins:elytra" = true
+		"air_chidori:launch_air_chidori" = true
+		"air_chidori:inventory_air_chidori" = true
+		"air_chidori:prevent_sprint_air_chidori" = true
+		"air_chidori:nine_lives_air_chidori" = true
+		"air_chidori:particle_air_chidori" = true
+		"origins:fresh_air" = true
+
+	[origins."origins:human"]
+		enabled = true
+
+	[origins."origins-classes:lumberjack"]
+		enabled = true
+		"origins-classes:tree_felling" = true
+		"origins-classes:more_planks_from_logs" = true
+
+	[origins."origins:shulk"]
+		enabled = true
+		"origins:shulker_inventory" = true
+		"origins:natural_armor" = true
+		"origins:strong_arms" = true
+		"origins:strong_arms_break_speed" = true
+		"origins:no_shield" = true
+		"origins:more_exhaustion" = true
+
+	[origins."origins-classes:cleric"]
+		enabled = true
+		"origins-classes:potion_bonus" = true
+		"origins-classes:better_enchanting" = true
+
+	[origins."deepwoken_origins:khan"]
+		enabled = true
+		"deepwoken_origins:khan/versatile" = true
+		"deepwoken_origins:khan/higherjump" = true
+		"deepwoken_origins:khan/monkeydefense" = true
+		"deepwoken_origins:khan/lessfall" = true
+
+	[origins."dark_chidori:dark_chidori"]
+		enabled = true
+		"origins:fire_immunity" = true
+		"origins:extra_reach" = true
+		"origins:ender_particles" = true
+		"origins:nether_spawn" = true
+		"dark_chidori:arrow_dark_chidori" = true
+		"dark_chidori:venomous_arrow_dark_chidori" = true
+		"dark_chidori:heal_dark_chidori" = true
+		"dark_chidori:venomous_heal_dark_chidori" = true
+		"dark_chidori:speed_dark_chidori" = true
+		"dark_chidori:venomous_speed_dark_chidori" = true
+		"dark_chidori:fall_immunity_dark_chidori" = true
+		"dark_chidori:max_health_dark_chidori" = true
+		"dark_chidori:walk_on_lava_dark_chidori" = true
+		"dark_chidori:walk_on_water_dark_chidori" = true
+		"dark_chidori:climbing_dark_chidori" = true
+		"dark_chidori:no_ranged_dark_chidori" = true
+		"dark_chidori:inventory_dark_chidori" = true
+		"dark_chidori:particle_dark_chidori" = true
+		"dark_chidori:ember_sleep_dark_chidori" = true
+
+	[origins."origins:merling"]
+		enabled = true
+		"origins:water_breathing" = true
+		"origins:water_vision" = true
+		"origins:aqua_affinity" = true
+		"origins:swim_speed" = true
+		"origins:like_water" = true
+		"origins:aquatic" = true
+		"origins:conduit_power_on_land" = true
+		"origins:air_from_potions" = true
+
+	[origins."witchorigins:flame_witch"]
+		enabled = true
+		"witchorigins:flame_witch/flame_mana" = true
+		"origins:fire_immunity" = true
+		"witchorigins:flame_witch/strike_of_sparks" = true
+		"witchorigins:flame_witch/lava_regeneration" = true
+		"witchorigins:flame_witch/heat_gauge" = true
+		"witchorigins:flame_witch/fire_ball" = true
+		"witchorigins:flame_witch/fiery_dash" = true
+		"witchorigins:flame_witch/water_hurts" = true
+		"witchorigins:flame_witch/reduced_health" = true
+
+	[origins."origins:arachnid"]
+		enabled = true
+		"origins:climbing" = true
+		"origins:master_of_webs" = true
+		"origins:carnivore" = true
+		"origins:fragile" = true
+		"origins:arthropod" = true
+
+	[origins."rads_origin_mod:vampire"]
+		enabled = true
+		"rads_origin_mod:vampire_tag" = true
+		"rads_origin_mod:vampire_gifts" = true
+		"rads_origin_mod:bat_form" = true
+		"rads_origin_mod:summon_bats" = true
+		"rads_origin_mod:vampire_leech" = true
+		"rads_origin_mod:vampire_undead_peace" = true
+		"rads_origin_mod:vampire_sunburn" = true
+		"rads_origin_mod:vampire_silver" = true
+		"rads_origin_mod:vampire_garlic" = true
+
+	[origins."aqua_chidori:aqua_chidori"]
+		enabled = true
+		"aqua_chidori:small_aqua_chidori" = true
+		"aqua_chidori:starter_gear_aqua_chidori" = true
+		"aqua_chidori:inventory_aqua_chidori" = true
+		"aqua_chidori:modify_crafting_aqua_chidori" = true
+		"aqua_chidori:modify_crafting2_aqua_chidori" = true
+		"aqua_chidori:hotblood_aqua_chidori" = true
+		"origins:water_breathing" = true
+		"origins:water_vision" = true
+		"origins:aqua_affinity" = true
+		"origins:swim_speed" = true
+		"origins:like_water" = true
+		"origins:aquatic" = true
+		"origins:conduit_power_on_land" = true
+		"origins:air_from_potions" = true
+		"aqua_chidori:climbing_aqua_chidori" = true
+		"aqua_chidori:lava_vision_aqua_chidori" = true
+		"aqua_chidori:fire_immunity_aqua_chidori" = true
+		"aqua_chidori:lava_speed_aqua_chidori" = true
+		"aqua_chidori:less_hearts_aqua_chidori" = true
+		"aqua_chidori:light_armor_aqua_chidori" = true
+		"aqua_chidori:particle_aqua_chidori" = true
+		"aqua_chidori:xp_slower_aqua_chidori" = true
+
+	[origins."rads_origin_mod:kitsune"]
+		enabled = true
+		"rads_origin_mod:kitsune_tag" = true
+		"rads_origin_mod:kitsune_nature" = true
+		"rads_origin_mod:fox_form" = true
+		"rads_origin_mod:fox_fireball" = true
+
+	[origins."rads_origin_mod:leprechaun"]
+		enabled = true
+		"rads_origin_mod:leprechaun_tag" = true
+		"rads_origin_mod:leprechaun_lucky" = true
+		"rads_origin_mod:leprechaun_gold" = true
+		"rads_origin_mod:leprechaun_tiny" = true
+		"rads_origin_mod:leprechaun_iron" = true
+		"rads_origin_mod:leprechaun_night_toggle" = true
+		"rads_origin_mod:leprechaun_night_vision" = true
+
+	[origins."witchorigins:ember_witch"]
+		enabled = true
+		"origins:fire_immunity" = true
+		"witchorigins:ember_witch/glowing_embers" = true
+		"witchorigins:ember_witch/ember_mana" = true
+		"witchorigins:ember_witch/strike_of_sparks" = true
+		"witchorigins:ember_witch/lava_regeneration" = true
+

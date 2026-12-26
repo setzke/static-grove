@@ -1,0 +1,13 @@
+name = "More Curios Slots"
+filename = "more_curios_slots-1.5-1201-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0f6dc753b388f643be5e7c8888e1f04802a31463"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9633314
+project-id = 1344694

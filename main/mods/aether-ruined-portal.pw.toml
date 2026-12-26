@@ -1,0 +1,13 @@
+name = "Aether Ruined Portals"
+filename = "aether-ruined-portal-3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b05a5767f3d25383308e4c4d259fca4abc5f9186"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7607802
+project-id = 1388747

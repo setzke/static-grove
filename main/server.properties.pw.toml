@@ -1,0 +1,8 @@
+name = "Server Configuration"
+filename = "server.properties"
+side = "server"
+
+[download]
+url = "https://setzke.github.io/static-grove/main/server.properties"
+hash-format = "sha256"
+hash = "b16b2a261a3a89c6343c1313dd465cc186334adc489c325d69c766a3692dd902"

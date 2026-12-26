@@ -1,0 +1,13 @@
+name = "NFU Library"
+filename = "nfulib-1.20.1-0.2.34.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5d20e44c54327ae004b4e8bd56e0894339949f1b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9323850
+project-id = 1653904

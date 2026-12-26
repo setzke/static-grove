@@ -1,0 +1,14 @@
+
+#Beach Grill
+[grill]
+	#Skewers left on the coals too long turn into Charred Skewers.
+	skewersCanBurn = true
+	#Width of the perfect window (1.0 = half of one side's cooking time). Larger is easier.
+	#Range: 0.25 ~ 3.0
+	perfectWindow = 1.0
+	#Grill speed multiplier (2.0 = everything cooks twice as fast).
+	#Range: 0.25 ~ 4.0
+	speed = 1.0
+	#Eating a Perfect skewer gives its effects for twice as long.
+	perfectDoublesEffects = true
+

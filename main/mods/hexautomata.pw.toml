@@ -1,0 +1,13 @@
+name = "HexAutomata"
+filename = "HexAutomata-forge-1.20.1-0.3.5.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "43e6b728004f68f65208dd0fe8bb8939b7f55742"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9847361
+project-id = 1481923

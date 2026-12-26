@@ -1,0 +1,29 @@
+{
+  "$schema": "../gear.schema.json",
+  "format_version": 1,
+  "replace_vanilla_gear": true,
+  "loot_upgrade_chance": 20,
+  "enchanted_book_chance": 20,
+  "projectile_speed_multipliers": {
+    "wooden": 0.62,
+    "golden": 0.45,
+    "stone": 1.0,
+    "iron": 1.12,
+    "diamond": 1.45,
+    "netherite": 1.62
+  },
+  "projectile_speed_cap": 2.0,
+  "golden_draw_time": 0.5,
+  "shurikens": {
+    "throw_speed": 2.0,
+    "base_damage": 1.5,
+    "cooldown_seconds": 0.6
+  },
+  "mobs": {
+    "upgrade_chance": 9.5,
+    "modded_weapon_chance": 50.0,
+    "dual_wield_chance": 5.0,
+    "ninja_skeleton_chance": 5.0,
+    "captain_shield": true
+  }
+}

@@ -1,0 +1,13 @@
+name = "Loot Integrations: Formations Overworld & Nether"
+filename = "lootintegrations_formations-1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "905229336cfbc29e69593ba31e1d75ac3cf25638"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8914584
+project-id = 1146867

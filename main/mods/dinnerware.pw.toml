@@ -1,0 +1,13 @@
+name = "Dinnerware"
+filename = "dinnerware-1.1.1-1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1aef459a2768b28546c61cca5ec4af1e0e6db2ea"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9921132
+project-id = 1486874

@@ -1,0 +1,13 @@
+name = "Cowblins"
+filename = "cowblins-2.1-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c62c678b093c26deb585eabb3df9bd5fee34c7e5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9482137
+project-id = 1425496

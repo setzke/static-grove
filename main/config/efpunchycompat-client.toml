@@ -1,0 +1,133 @@
+
+[client]
+	#Only Render Main Hand With Two Handed Weapons
+	#When enabled, if the item in your main hand has one of the
+	#following Epic Fight weapon styles, only Punchy's main hand
+	#is rendered in first person - the off hand is hidden
+	#(with Punchy's own animated hand_in/hand_out transition,
+	#not an abrupt pop) regardless of what item, if any, you're
+	#holding in it:
+	#  - Two Handed (CapabilityItem.Styles.TWO_HAND)
+	#  - Sheathed (CapabilityItem.Styles.SHEATH)
+	#  - Guard Stance (CapabilityItem.Styles.OCHS)
+	#  - epicfight.style.scythe (added by third-party weapon mods)
+	#  - Yamato (added by third-party weapon mods)
+	#Exception: dual wielding two compatible one-handed weapons (two
+	#swords, two daggers, two greataxes, etc.) also makes Epic Fight
+	#report Two Handed for both, but the off hand is genuinely in
+	#use there - this option does not hide it in that case, both
+	#hands render normally while dual wielding.
+	#This only affects Punchy's rendering while Epic Fight itself
+	#isn't already taking over the first-person view (e.g.
+	#mid-attack); it has no effect on Epic Fight's own rendering.
+	#Default: true
+	only_render_main_hand_with_two_handed_weapon = true
+	#Hide Two Handed Style Item In Offhand
+	#When enabled, if the item in your OFF hand itself has one of
+	#the Epic Fight weapon styles that normally hides the off hand
+	#(Two Handed, Sheathed, Guard Stance, etc - same list as above),
+	#it is hidden the same way, with Punchy's own animated
+	#hand_in/hand_out transition - EVEN IF your main hand is NOT
+	#holding a weapon with one of those styles.
+	#This covers weapons like Sword and Dagger, whose style while
+	#sitting in the off hand depends on what's in the MAIN hand:
+	#they report Two Handed (hidden) by default, and only report
+	#One Handed (visible) while the main hand holds their genuine
+	#dual-wield partner (another sword, another dagger, etc) - that
+	#exception is preserved here too, both hands render normally
+	#while actually dual wielding.
+	#This only affects Punchy's rendering while Epic Fight itself
+	#isn't already taking over the first-person view (e.g.
+	#mid-attack); it has no effect on Epic Fight's own rendering.
+	#Default: true
+	hide_two_handed_style_item_in_offhand = true
+	#Empty Main Hand When Sheathed
+	#When enabled, if the item in your main hand has the
+	#Sheathed Epic Fight weapon style (CapabilityItem.Styles.SHEATH
+	#- e.g. the Uchigatana while its Battojutsu innate skill has
+	#it sheathed), Punchy's main hand is perceived as completely
+	#empty (bare fists), with its own animated hand_in/hand_out
+	#transition, instead of showing the sheathed weapon as if it
+	#were still being held.
+	#The main hand goes back to showing the weapon normally as
+	#soon as its style stops being Sheathed (e.g. drawing it again
+	#with the iaijutsu draw-attack switches it back to Two Handed).
+	#This only affects Punchy's rendering while Epic Fight itself
+	#isn't already taking over the first-person view (e.g.
+	#mid-attack); it has no effect on Epic Fight's own rendering.
+	#Default: true
+	empty_main_hand_when_sheathed = true
+	#Hide Unpaired Dual-Wield Offhand
+	#When enabled, if the item in your OFF hand is a genuine
+	#dual-wield weapon (one whose Epic Fight weapon capability
+	#reports canBePlacedOffhand() == true - the same flag Epic
+	#Fight's own Sword/Dagger dual wield uses, and the same flag
+	#dual-wield addon mods set for their own weapon categories,
+	#e.g. longsword/tachi/spear/greatsword/axe via
+	#'Epic Fight | Dual Wielded Weapons Expansion'), but it is
+	#NOT currently paired with a matching weapon in the main hand
+	#(Epic Fight's own isOffhandItemValid() is false), the off
+	#hand is hidden with Punchy's own animated hand_in/hand_out
+	#transition - exactly as if the item had been removed.
+	#Unlike the two options above, this is keyed off whether the
+	#weapon ITSELF is a dual-wield weapon, not off a specific
+	#Epic Fight Style name - it only ever affects weapons that
+	#are actually meant to be dual wielded, and never affects
+	#ordinary single-wield items placed in the off hand (shields,
+	#torches, etc), regardless of what the main hand holds.
+	#This only affects Punchy's rendering while Epic Fight itself
+	#isn't already taking over the first-person view (e.g.
+	#mid-attack); it has no effect on Epic Fight's own rendering.
+	#Default: true
+	hide_unpaired_dual_wield_offhand = true
+	#Debug: Log First Person Handoff
+	#Diagnostic option, OFF by default - only turn this on while
+	#actively troubleshooting a first-person hand rendering issue
+	#and reporting it, then turn it back off.
+	#When enabled, writes a line to the game's log (logs/latest.log)
+	#every time this addon's Epic Fight <-> Punchy first-person
+	#render handoff decision changes, and every time its anti-flicker
+	#circuit breaker (see EpicFightBridge#applyAntiFlickerLockout)
+	#engages or disengages - including the raw diagnostic signals
+	#(current living motion, Epic Fight mode, canPlayAttackAnimation,
+	#hit result type) at that moment, so a reported glitch can be
+	#matched against what this addon actually saw/decided.
+	#Can log a lot of lines during a rapid flicker - that is the
+	#point, but remember to turn it back off afterwards.
+	#Default: false
+	debug_log_first_person_handoff = false
+	#Ignore NBT-only item changes for Punchy's equip animation
+	#If the held item keeps the same Item and only its NBT changes, and the
+	#item itself says it must not trigger a re-equip animation
+	#(IForgeItem#shouldCauseReequipAnimation == false), Punchy no longer
+	#replays hand_out/hand_in. Fixes weapons that rewrite NBT on every swing
+	#(e.g. block_factorys_bosses swords/dagger) shaking when using GUI blocks.
+	#Items using Forge's default behaviour are not affected.
+	#Default: true
+	ignore_nbt_only_equip_changes = true
+	#Keep efn_fp_mesh 3D weapon models during Punchy hand animations
+	#Only used when efn_fp_mesh is installed. While Punchy animates the hand
+	#leaving/entering the screen it still draws the previous item although the
+	#real hand is already empty/different; efn_fp_mesh then falls back to the
+	#flat inventory sprite. This makes it keep drawing the 3D model.
+	#Works for any item efn_fp_mesh can render as a mesh, not just Nightfall.
+	#Default: true
+	fix_fp_mesh_flat_item_during_punchy_animations = true
+	#Guard Punchy mining animation without a minable target
+	#After mining a block, when nothing minable is targeted (or the
+	#block needs another tool), vetoes Punchy's new mining clips and
+	#stops its mining tracking. Prevents the endless hand shake with
+	#pickaxes/axes regardless of which other mod retriggers it.
+	#Default: true
+	guard_punchy_mining_without_target = true
+	#Disable Punchy's Built-in Epic Fight Compat
+	#Punchy 3.x ships its own Epic Fight integration ('punchy/epicfight')
+	#that makes Punchy leave the first-person hands to Minecraft for
+	#the whole time you are in Epic Fight mode. That overrides this
+	#addon's finer handoff (Punchy visible unless Epic Fight is actually
+	#animating an action). When enabled, this addon removes Punchy's
+	#built-in rule through Punchy's public API so only this addon decides.
+	#Has no effect on Punchy versions that don't have that rule.
+	#Requires a game restart. Default: true
+	disable_punchy_builtin_epic_fight_compat = true
+

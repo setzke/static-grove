@@ -1,0 +1,13 @@
+
+#Endgame ink loot injection
+[loot]
+	#Loot tables that receive the ink pool, as 'namespace:path'. Case-insensitive.
+	#'*' matches any run of characters, so 'irons_spellbooks:chests/*' is every ISS chest table and
+	#'*:chests/*' is every chest table from every mod. An entry with no ':' is read as 'minecraft:<entry>'
+	#(so to match everything use '*:*').
+	#WARNING: this also matches block and mob loot tables if your pattern is broad enough.
+	#Applies on the next world load or /reload. An empty list disables the injection.
+	lootTables = ["minecraft:chests/end_city_treasure", "minecraft:chests/ancient_city", "minecraft:chests/bastion_treasure", "minecraft:chests/stronghold_library"]
+	#Loot tables that never receive the pool, even if matched above. Same pattern rules.
+	lootTableExcludes = []
+

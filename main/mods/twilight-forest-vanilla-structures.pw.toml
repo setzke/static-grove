@@ -1,0 +1,13 @@
+name = "Twilight Forest Vanilla Structures"
+filename = "TF_Vanilla_Structures.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2323864c11f075426c9b981703e38e4298c88ae8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8553899
+project-id = 1634705

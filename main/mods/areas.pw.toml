@@ -1,0 +1,13 @@
+name = "Areas"
+filename = "areas-1.20.1-7.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9c9c9892f952970e54e362a16b10ae8e1d6e0e99"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9276945
+project-id = 391701

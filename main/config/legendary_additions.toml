@@ -1,0 +1,160 @@
+
+# Options related to the Meat Rack. It is used to decay rotten meat to leather and then to bone
+[meat-rack]
+	#Range: 1 ~ 100000
+	"Tick Amount Before Leather, 20 ticks = 1s" = 2400
+	#Range: 1 ~ 100000
+	"Tick Amount Before Bone, 20 ticks = 1s" = 2400
+
+# Options related to the Honey Pond. It is used to heal the player and can be refilled with honey bottle
+[honey-pond]
+	#Range: 0 ~ 100000
+	"Max Healing Charges" = 10
+	#Range: 0 ~ 100000
+	"Health Restored Per Use" = 6
+	#Range: 0 ~ 100000
+	"Healing Charges Restored By Honey Bottle" = 5
+
+[obelisk]
+	"Default Obelisk Xp Values In Creative Tab" = [250, 500, 1000, 1500]
+	"Can Obelisk Be Destroyed" = false
+
+# Options related to the Obelisk XP reward.
+[obelisk-xp-reward]
+	#Range: 0 ~ 100000
+	"XP Amount" = 1000
+	#Range: 0 ~ 100
+	"XP Radius" = 20
+
+[mud-trap]
+	#Range: 0 ~ 100
+	"Default Height Of The Mud Trap Poison Gas" = 3
+	#Range: 0 ~ 100
+	"Default Diameter Of The Mud Trap Poison Gas" = 1
+
+[glowing-bulb]
+	# Whether the Glowing Bulb plant is enabled. When false, any existing or newly-generated bulbs break on next tick.
+	"Glowing Bulb Enabled" = true
+
+[furniture]
+	# Whether mobs are prevented from sitting on Valhelsia Furniture chairs and stools.
+	# Those blocks seat any non-player living entity that simply walks into them, which is not configurable in Valhelsia Furniture itself.
+	# Players are never affected: right-clicking a chair still works.
+	"Prevent Mobs Sitting On Furniture" = true
+
+[death-scroll]
+	# Whether the Death Scroll is enabled or not.
+	# It won't make the item or its recipe disappear, but will prevent the capability management behind the Death Scroll behavior.
+	"Death Scroll Enabled" = true
+	# Maximum number of death entries kept in the Death Note. Oldest entries drop past this. 0 disables recording.
+	#Range: 0 ~ 100
+	"Death Note Max Entries" = 24
+
+[rune-of-the-forest]
+	# Command run when a player right-clicks the Rune of the Forest entity.
+	# Runs as the player with permission level 2, so @s targets the player.
+	"Rune Of The Forest Command" = "function legendary_additions:rune_of_the_forest"
+	# Whether the rune entity disappears after being used.
+	"Rune Of The Forest Consumed" = true
+	# Radius in blocks around the rune in which every player also runs the command as themselves. 0 only runs it for the player who took the rune.
+	#Range: 0.0 ~ 256.0
+	"Rune Of The Forest Radius" = 30.0
+	# Command run once when the Rune of the Forest is taken, no matter how many players are around.
+	# Runs as the server at the rune position with permission level 2, after the delay below.
+	# The delay survives a server restart. Leave empty to disable.
+	"Rune Of The Forest World Command" = "function legendary_additions:rune_of_the_forest_world"
+	# Delay in seconds before the world command runs.
+	#Range: 0.0 ~ 86400.0
+	"Rune Of The Forest World Command Delay" = 30.0
+
+[f1-hud-cycle]
+	# When enabled, F1 cycles through 3 states: HUD+hand visible, hand only, all hidden.
+	"F1 HUD Cycle Enabled" = true
+
+[waystones]
+	# When enabled, waystones must be fueled with ender pearls (right-click a waystone with a pearl, sneak to insert the whole stack) and each teleport from a waystone consumes one.
+	"Waystone Pearls Required" = false
+
+[mushroom-kingdom]
+	# Master switch for the Mushroom Kingdom dimension.
+	# When false: nothing can travel into the dimension (portals, /tp, /execute in), players logging in inside it are moved to the overworld spawn, the bundled map is not installed into new worlds and the distant bell does not toll.
+	# The dimension still technically loads but is unreachable.
+	"Mushroom Kingdom Enabled" = false
+
+[airship-dimension]
+	# Master switch for the airship dimension experience.
+	# When false: new players are not teleported in, the structure is not placed, the dimension's gamerule overrides are not applied, the intro does not play, and the dimension's in-world effects (wind, fall-out, world border, block protection, damage cancel) are inactive.
+	# The dimension still technically loads but is unreachable: nothing can travel into it (portals, /tp, /execute in) and players logging in inside it are moved to the overworld spawn.
+	"Airship Dimension Enabled" = false
+	# Pre-generate overworld chunks around 0,0 in the background so Distant Horizons LODs are ready when descending from the airship. Runs once per world.
+	"Overworld Pregen Enabled" = true
+	# Radius in chunks around 0,0 to pre-generate.
+	#Range: 0 ~ 512
+	"Overworld Pregen Radius" = 64
+	# Seconds to wait after the first player joins before pregen starts.
+	#Range: 0 ~ 3600
+	"Overworld Pregen Delay Seconds" = 60
+	# Max chunks generating simultaneously. Lower = less lag, slower pregen.
+	#Range: 1 ~ 32
+	"Overworld Pregen Max In Flight" = 4
+	# Client side. For a while after a player lands in the overworld from the airship, Distant Horizons is temporarily switched to the Balanced CPU preset so the overworld LODs show up quickly. The player's own CPU preset is restored afterwards and never changed in their config.
+	"DH CPU Boost Enabled" = true
+	# Seconds to keep the Distant Horizons CPU boost after the player lands in the overworld.
+	#Range: 0 ~ 3600
+	"DH CPU Boost After Landing Seconds" = 60
+
+[player-locator]
+	# Whether the player locator bar is enabled.
+	Enabled = true
+	# If true, the locator bar only shows while Tab is held.
+	"Only On Tab" = false
+	# Server tick interval between locator updates. 20 ticks = 1 second.
+	#Range: 1 ~ 200
+	"Ticks Between Updates" = 10
+	# Players further than this (in blocks) are not shown. 0 = unlimited.
+	#Range: 0 ~ 100000
+	"Max Distance" = 2000
+	# Maximum number of player markers visible at once.
+	#Range: 1 ~ 50
+	"Max Markers" = 8
+	# Whether the latest death position can be shown on the locator bar. Players also need the legendary_additions:death_locator ability.
+	"Death Marker" = true
+	# The death marker disappears once the player comes within this many blocks of it.
+	#Range: 1 ~ 64
+	"Death Marker Clear Radius" = 4
+
+[spawners]
+
+	[spawners.spider-eggs]
+		#Range: 1 ~ 1000
+		" Horizontal Detection Range Of Spider Eggs In Blocks" = 10
+		#Range: 1 ~ 1000
+		" Y Detection Range Of Spider Eggs" = 4
+
+		[spawners.spider-eggs." Mobs spawning when activated"]
+			" Formatted like 'mob namespace; weight'" = ["minecraft:spider;20"]
+
+[reset-trades]
+	# Whether the reset trade button is enabled or not
+	" Reset Trade Enabled" = true
+	# Amount of item removed at each reset merchant trade
+	#Range: 0 ~ 100000
+	" Reset Trade Item Amount Cost" = 2
+	# Item removed at each reset merchant trade
+	"Reset Trade Item Cost" = "minecraft:emerald"
+	# Horizontal position offset of Reset Trade Button in Merchant Trade Screen
+	#Range: -10000 ~ 10000
+	"Reset Trade Button Offset X" = 0
+	# Vertical position offset of Reset Trade Button in Merchant Trade Screen
+	#Range: -10000 ~ 10000
+	"Reset Trade Button Offset Y" = 0
+	# Merchant entity ids whose trades cannot be reset (fixed trades, nothing to reroll)
+	"Reset Trade Excluded Merchants" = ["irons_spellbooks:priest"]
+
+[integration]
+
+	[integration.legendary-survival-overhaul]
+		# Amount of health restored of the most damaged limb at each honey pond consumption
+		#Range: 0 ~ 10000
+		"Limb Health Restored" = 10
+

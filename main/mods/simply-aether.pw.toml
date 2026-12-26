@@ -1,0 +1,13 @@
+name = "Simply Swords: Aether"
+filename = "simply_aether-1.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "68776df10500bc9eb859e2a82f0790dbfe5a99c9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9294694
+project-id = 1760670

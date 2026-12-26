@@ -1,0 +1,13 @@
+name = "Twilight Forest/Origins fix"
+filename = "nagafix-1.0.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1a42b084260eaa24422a8b95f9d4ff2d538d2cd2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8107281
+project-id = 1520318

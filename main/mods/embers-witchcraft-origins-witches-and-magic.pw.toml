@@ -1,0 +1,13 @@
+name = "Witchcraft Origins: Whimsical Witch Origins"
+filename = "witchorigins-1.0.4.1.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a74ad7930cde1a8ed87392c38b6e1187b719ff0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8569175
+project-id = 1375512

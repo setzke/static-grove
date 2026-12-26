@@ -1,0 +1,13 @@
+name = "LUMINOUS: OVERWORLD"
+filename = "Luminous Overworld V1.5.52 - Forge 1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ef38eb7d7976f9f49450878d03da83399d93268c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8163083
+project-id = 909107

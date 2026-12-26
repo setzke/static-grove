@@ -1,0 +1,13 @@
+name = "Aqua Chidori Origin - Origins Addon"
+filename = "aquachidori-forge-1.20.1-1.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "40473ef5c0d076443f7df4e943f76969bbcf4f3e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5119188
+project-id = 889546

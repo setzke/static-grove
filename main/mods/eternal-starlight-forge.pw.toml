@@ -1,0 +1,13 @@
+name = "Eternal Starlight Forge"
+filename = "EternalStarlight-0.9.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "df53c5b4cf8745956f90da8ece2c1694f6915adf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9650210
+project-id = 1567133

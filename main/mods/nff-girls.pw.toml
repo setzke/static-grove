@@ -1,0 +1,13 @@
+name = "NFF: Girls"
+filename = "nffgirls-1.20.1-0.2.34.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fab92a9b768dda17f5fd38813b53eef1f55d47f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9323865
+project-id = 838733

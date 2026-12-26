@@ -1,0 +1,13 @@
+name = "Dark Chidori Origin - Origins Addon"
+filename = "darkchidori-forge-120.1-1.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "217252f18ead01354eb81c769cdbe700a4b77f00"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5126653
+project-id = 890366

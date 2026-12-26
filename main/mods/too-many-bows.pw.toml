@@ -1,0 +1,13 @@
+name = "Too Many Bows"
+filename = "too_many_bows-forge-4.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ba2b2ff6eb4dccd456979e57d80e76fc482c8cc9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9583831
+project-id = 1141533

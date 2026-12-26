@@ -1,0 +1,13 @@
+name = "MOS - Moog's Ocean Structures"
+filename = "MoogsOceanStructures-universal-1.20-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0316fce4cd504afa0559086d79241a4b7c911c65"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10063013
+project-id = 1628830

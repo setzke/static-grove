@@ -1,0 +1,13 @@
+name = "Kiwi’s Mobs"
+filename = "kiwi-monsters-1.20.1-1.46.341-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dba478a5112bd71cd5a17f0b415003bb6c95dc63"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10106436
+project-id = 1765329

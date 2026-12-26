@@ -1,0 +1,13 @@
+name = "Twilight：Dusk"
+filename = "twilight_dusk-1.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fc2e8909141d7634efc19c500298365cc063b803"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10060516
+project-id = 1731214

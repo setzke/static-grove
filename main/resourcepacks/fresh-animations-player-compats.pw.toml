@@ -1,0 +1,13 @@
+name = "Fresh Animations: Player Compats"
+filename = "FA-Player-Compats-1.3.6-mc1.20.1.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "48d951bc69719a38ffec9f119095acc62c717cfe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10182900
+project-id = 1760592

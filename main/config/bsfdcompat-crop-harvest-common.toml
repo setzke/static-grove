@@ -1,0 +1,5 @@
+#Item IDs removed from right-click crop harvest drops.
+#Add seeds from other mods here. Items that are both the crop and its planting material
+#(carrots, potatoes, onions, rice, cryo roots, etc.) are intentionally not excluded.
+excludedDrops = ["minecraft:wheat_seeds", "minecraft:beetroot_seeds", "minecraft:melon_seeds", "minecraft:pumpkin_seeds", "minecraft:torchflower_seeds", "minecraft:pitcher_pod", "farmersdelight:cabbage_seeds", "farmersdelight:tomato_seeds", "blue_skies:winter_leaf_seeds", "blue_skies:fiery_bean_seeds", "blue_skies:scalefruit_seeds", "blue_skies:pine_fruit_seeds"]
+

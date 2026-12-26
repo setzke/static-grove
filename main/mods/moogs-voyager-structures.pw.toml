@@ -1,0 +1,13 @@
+name = "MVS - Moog's Voyager Structures"
+filename = "MoogsVoyagerStructures-universal-1.20-5.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "48237f841035d787256b0f20acea796faf5b9761"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10063017
+project-id = 656977

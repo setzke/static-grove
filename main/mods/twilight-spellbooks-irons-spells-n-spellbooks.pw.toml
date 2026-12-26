@@ -1,0 +1,13 @@
+name = "Twilight Spellbooks: Iron's Spells 'n Spellbooks Addon"
+filename = "twilight_spellbooks-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a0a63721069027f4cc84239c43009c48f961f4cd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8597060
+project-id = 1585352

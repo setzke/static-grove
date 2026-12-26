@@ -1,0 +1,13 @@
+name = "EnhancedVisuals"
+filename = "EnhancedVisuals_FORGE_v1.8.35_mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9aee4d79c6b4c6e151315f4320e3c927ddb748d4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9721092
+project-id = 255389

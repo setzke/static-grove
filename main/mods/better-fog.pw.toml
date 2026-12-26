@@ -1,0 +1,13 @@
+name = "Better Fog"
+filename = "betterfog-forge-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "e4b1ea60f09c1016371faf6e3b44aca1f15510b1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8472842
+project-id = 836630

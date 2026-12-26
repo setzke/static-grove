@@ -1,0 +1,13 @@
+name = "Ruins Of Gaia(ROG)"
+filename = "rog-1.0.0-1.20.1(Forge)-BETA.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d771ebfde5cec40c2af0a31902748148cd5e728d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6430277
+project-id = 1244630

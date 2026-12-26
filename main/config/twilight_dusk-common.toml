@@ -1,0 +1,38 @@
+twilight_lootr_enabled = true
+fix_weather_command = true
+phantom_knight_tools = true
+#幻影骑士手里的骑士金属矛是否在视觉上显示为幻影骑士矛。
+#true（默认）＝ 外观是幻影骑士矛，实际物品不变；
+#false       ＝ 保持骑士金属矛的外观。
+phantom_knight_spear_retexture = true
+#幻影骑士手里的骑士金属矛是否直接替换成幻影骑士矛物品。
+#false（默认）＝ 只改外观（见 phantom_knight_spear_retexture），实物品仍是骑士金属矛；
+#true        ＝ 真正换成幻影骑士矛，掉落与拾取都是该物品。
+phantom_knight_spear_upgrade = false
+#长矛在手持 / 第三人称 / 头戴场景是否使用矛尖朝上的竖直模型。
+#false（默认）＝ 使用原本的倾斜贴图与变换；
+#true        ＝ 使用矛尖朝上的竖直贴图与变换。
+#物品栏图标不受影响；改动需要重新启动游戏才会重新烘焙模型。
+spear_vertical_model = false
+scepter_retexture = true
+#权杖在物品栏（背包 / 快捷栏 / JEI 列表）里的图标是否使用 3D 模型。
+#false（默认）＝ 使用本包手绘的 2D 平面贴图，图标填满格子；
+#true        ＝ 使用 3D 模型，图标按模型投影显示（会比 2D 略小）。
+#本项与 scepter_3d_world 相互独立，可以「物品栏 2D ＋ 手持 3D」。
+scepter_3d_gui = false
+#权杖在手持、掉落物、物品展示框等非物品栏场景是否使用 3D 模型。
+#true（默认）＝ 使用 3D 模型；
+#false       ＝ 退回 2D 平面贴图。
+#本项与 scepter_3d_gui 相互独立。
+scepter_3d_world = true
+#德格卢斯的生命上限（默认 320）。
+#改动会应用到之后生成、或重新进入世界时加载的德格卢斯。
+#Range: 1.0 ~ 100000.0
+deglus_max_health = 320.0
+#德格卢斯二阶段的近战攻击力（默认 8.0）。
+#Range: 0.0 ~ 10000.0
+deglus_attack_damage = 8.0
+#德格卢斯荒芜法术弹的直接伤害（默认 6.0）。
+#Range: 0.0 ~ 10000.0
+deglus_spell_damage = 6.0
+

@@ -1,0 +1,13 @@
+name = "Create: Steam 'n' Rails"
+filename = "Steam_Rails-1.7.4-forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7852606824f98e35c4d2466aac09c8b7a13a4947"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10082478
+project-id = 688231

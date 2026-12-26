@@ -1,0 +1,12 @@
+name = "Static Grove"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6751ff73de2fd9316d3217a9d3b2a0df7f53d3e2becc1de18dea79aee2603e1b"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"
