@@ -25,6 +25,16 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 `dev` **v0.1.4**
 * Added mod [ClipShot: Screenshot to Clipboard](https://www.curseforge.com/minecraft/mc-mods/clipshot-screenshot-to-clipboard)
 * ~~Fixed~~ Tweaked `Resource Pack Overrides` settings again
+* Added mod [Touch'n Motion](https://www.curseforge.com/minecraft/mc-mods/touch-and-motion)
+* Added mod [EMF Compat: Core](https://www.curseforge.com/minecraft/mc-mods/emf-compat-core)
+* removed `entity-player-compat`
+* added `stradat`'s EMF Compat add-ons (client-only)
+    * [EMF Compat: Better Combat](https://www.curseforge.com/minecraft/mc-mods/emf-compat-better-combat)
+    * [EMF Compat: Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/emf-compat-irons-spells-n-spellbooks)
+    * [EMF Compat: Carry On](https://www.curseforge.com/minecraft/mc-mods/emf-compat-carry-on)
+    * [EMF Compat: Gliders](https://www.curseforge.com/minecraft/mc-mods/emf-compat-gliders)
+
+
 
 `dev` **v0.1.34**
 * Fixed `Resource Pack Overrides` settings
