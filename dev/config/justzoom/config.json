@@ -1,6 +1,6 @@
 {
   "server": {
-    "allow_standalone_zoom": true
+    "allow_standalone_zoom": false
   },
   "zoom": {
     "base_zoom_factor": 75,

@@ -1,11 +1,11 @@
 name = "Static Grove"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "bec4fe9f8359b746c413f0a64d1393ab96615893a51ff244c5af671fce81a6d9"
+hash = "9deb2165c68c9812f3478b23af8749137f625303e3387e1f39773db5745bb01b"
 
 [versions]
 forge = "47.4.28"

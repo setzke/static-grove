@@ -1,12 +1,18 @@
 # Modpack Scratchpad & TODO
 
 ## High Priority
-- Set up base mods and configs in `/dev/`
-- Configure server vs. client overrides in `.packwizignore`
-- Keybind fixes if needed
+
+- Query: Field Guide missing entries
+- Possibly: Field Guide addons & 2D texture pack
+- DH disabled on clients by default
+- TEST: Just Zoom config.
+- Think about `Create: Infinite Railways`
+- Test `Overflowing Bars`
+- Add config for resource packs for Default Options
+
 
 ## Low Priority / Polish
-- Custom `unsup.ini` theme colors & subtitle
+- Keybind fixes if needed
 - Main menu / custom resource pack tweaks
 
 ## Backburner / Ideas

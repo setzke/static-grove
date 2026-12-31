@@ -1,0 +1,13 @@
+name = "Immersive Overlays"
+filename = "immersiveoverlays-1.8.10-1.20.1-forge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "68e04bc1fe5f177f0da8f11645dec7245eb28109"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10531917
+project-id = 1245453

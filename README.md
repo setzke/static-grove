@@ -8,10 +8,11 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 > **⚠️ CurseForge Users:**  
 > After importing the zip, open **Profile Options** and add `-javaagent:unsup.jar` to **Additional Arguments** *before* launching for the first time, otherwise mods and default keybinds will not download.
 
-### Downloads
+### DownloadsRemoved mod `Resource Pack Overrides`
+* 
 
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.1-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.2-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -20,6 +21,32 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 </details>
 
 ## Changelog
+
+### Dec 30, 2026
+`dev` **1.0.2**
+* Removed mod `Hex Casting Additions`
+* Removed mod `Deadly Weather: lightning/thunder storms`
+* Removed mod `Resource Pack Overrides`
+* Added mod `Packet Fixer`
+* Added mod `Hexerei`
+* Added mod `Sound`
+* Added mod `Legendary Tooltips` (Client Side)
+* Added mod `Durability Tooltip` (Client Side)
+* Added mod `Advancement Plaques`
+* Added mod `Distant Horizons: A Level of Detail mod`
+* Added mod `Field Guide`
+* Added mod `Recipes & Structures [Field Guide Addon]`
+* Added mod `Overflowing Bars` (Client Side)
+* Added mod `Default Options` (Client Side)
+* Added required mods for the above (Some only Client Side)
+* Config: `Just Zoom` standalone turned off
+* Config: `Continuity` emissive textures disabled
+* Set mod `ClipShot: Screenshot to Clipboard` client-only 
+
+
+
+<details>
+<summary>Older Updates</summary>
 
 ### Dec 25, 2026
 `dev` **v1.0.1**
@@ -124,9 +151,6 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 `dev` **v0.0.0**
 * Reset to [Static Grove 12-16 update](https://www.curseforge.com/minecraft/modpacks/static-grove/files/10361862)
 
-
-<details>
-<summary>Older Updates</summary>
 
 ### Dec 16, 2026
 `dev` **v0.1.5**

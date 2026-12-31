@@ -1,0 +1,13 @@
+name = "Asphodel API"
+filename = "asphodel_api-1.4.5-1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7882d5775322d2cf8dd939e7380dda3c3323f1e1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10395580
+project-id = 1797432

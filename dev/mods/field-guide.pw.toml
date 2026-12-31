@@ -1,0 +1,13 @@
+name = "Field Guide"
+filename = "fieldguide-2.0.0-1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "373e0495d80182940b3d2ee4cacef419dac8dc50"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10694835
+project-id = 1470590
