@@ -31,7 +31,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 * Added resource pack `Fresh Animations`
 * Added resource pack `Freshly Twilighted [Fresh Animations x The Twilight Forest]`
 * Added resource pack `Mod Descriptions`
-* Added resource pack for custom field guide descriptions
+* Added resource pack for custom `Field Guide` descriptions
 * Added mod `Colorful Hearts` (client side)
 * Added mod `AttributeFix`
 * Update mod `Rad's Origins Mod` 1.0.3 -> 1.0.4
