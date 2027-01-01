@@ -24,6 +24,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ### Dec 31, 2026
 `dev` **1.0.3**
+* Disabled mod `Distant Horizons` on client side
 * Removed mod `Origins (Fabric)`
 * Removed mod `Overloaded Armor Bar`
 * Added resource pack `Modded Omelet - Modern Spawn Eggs`
