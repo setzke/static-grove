@@ -2861,6 +2861,14 @@ file = "config/deeperdarker-common.toml"
 hash = "8cbd895ecaf34f553f3fc87b5009edcfad3f22fbc44c85d2364b3dd50b38d1b5"
 
 [[files]]
+file = "config/defaultconfigs/extra/config/DistantHorizons.toml"
+hash = "56799d4414e2820ba765b077c64ced44ffa4f3b6777d9027529b875bffe5ac6c"
+
+[[files]]
+file = "config/defaultoptions-common.toml"
+hash = "59c26484350b60853a4fcebee8a53d380fc8de223f422e38aa0a3ff78f5d72bb"
+
+[[files]]
 file = "config/dinnerware-client.toml"
 hash = "97e2af5ebfcd63191254bd46dbc9d952e48d7a896e9326b6b303a0ba68a94b38"
 
@@ -3090,7 +3098,7 @@ hash = "a1f5418ea2735fe080ad97efa9718712496e309bf0e7e859c47b1dd56e751149"
 
 [[files]]
 file = "config/fml.toml"
-hash = "506f0c4c714bf1528d45ab8202f303bde6ba5f9e53778c92a679efbc185afb12"
+hash = "5efab30d27f172991b91c0601ec56ae66ccfa66813e6c079dcea9a1f9412a29e"
 
 [[files]]
 file = "config/footpaths-common.toml"
@@ -3554,7 +3562,7 @@ hash = "1d1fab79609a8d7712a028397e4cb6e0cc4841c6200906067c4cfa028dd33014"
 
 [[files]]
 file = "config/justzoom/config.json"
-hash = "20b3c68d40388a8f0f53cbef0c12bced8b93acaed5695b4b14bce3910826235f"
+hash = "32bf4273398c6b338670d556ea948fbd3f357ac0e3e41ceb0d8e9eecc202dc26"
 
 [[files]]
 file = "config/keybindbundles-client.toml"
@@ -3858,11 +3866,7 @@ hash = "6d7791efb46d0e3f5369fb240d491348814d7245c408eadb0751029fdde5cf27"
 
 [[files]]
 file = "config/overflowingbars-client.toml"
-hash = "95eff954328b6ce0d67ab9a0f6e6893f89c4b7784484ea49633a5b6231d846fa"
-
-[[files]]
-file = "config/overloadedarmorbar-client.toml"
-hash = "e019488eb143812fe4d2872c8ae955fda154974d727ab74c4d84deec780a5aa3"
+hash = "927cd51edd8615f3b4582700390ca168e1da43983dbdd601f4dcf73a1ca536a4"
 
 [[files]]
 file = "config/packetfixer.properties"
@@ -3939,6 +3943,10 @@ hash = "f07bb7a059a2b0416a62fc1e2932ca459f807c9e3937dba42d7a7c9dec47bd04"
 [[files]]
 file = "config/quark-common.toml"
 hash = "fedbbde3fe40c39afe3628c07d6ca35c40c8626a715d47a6048c34748b44f606"
+
+[[files]]
+file = "config/rads_origin_mod-client.toml"
+hash = "16bf768407d8eeee04bb746313322b1e7f65e080e8c99151b2553f2c15d3a568"
 
 [[files]]
 file = "config/railways-client.toml"
@@ -4522,7 +4530,7 @@ hash = "7df74722394aa6f9b662317ad4840fc9b0a2e11c394ef6da2b3d9eabb62808d3"
 
 [[files]]
 file = "config/twilightforest-common.toml"
-hash = "2d8051f2d41dd6ee7b9e6570e84cd18a3e2d013c0890c95c0b66e7ecce0346b8"
+hash = "f42ad652123633bb2e15fc7b43122d40a68e317a399c4f7d9c28a517c9e80433"
 
 [[files]]
 file = "config/twistedforest-server.toml"
@@ -4840,6 +4848,11 @@ hash = "005af99c3e9c5af370c1b161258ef80c508d17e011bb0b3e13397c773087c6d4"
 metafile = true
 
 [[files]]
+file = "mods/attributefix.pw.toml"
+hash = "828d571a91296e2ee3be1ec509619ea01f6a61a03958461fbe543bd377daa194"
+metafile = true
+
+[[files]]
 file = "mods/azurelib.pw.toml"
 hash = "221ca056c2a65f3f78c707a8e099762daf3b9800db551a25f3c7611e0b96f6d3"
 metafile = true
@@ -5017,6 +5030,11 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "9b8e612105802801c05bb029a54d7727482fc3a331afc5eb9aafc916c28d4d5e"
+metafile = true
+
+[[files]]
+file = "mods/colorful-hearts.pw.toml"
+hash = "d398f8bed91bb94f6cac8128e7894df7cb9db1016fe3f6bb5f6a402b1af38be7"
 metafile = true
 
 [[files]]
@@ -5421,12 +5439,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "6007d0e104b02cb687438df031bf28e45a24189acafa0b9b2696b893b185bd57"
+hash = "bebde964cdaa0e9ce53885bd2a0bdb8bf71245c58895e9cea9e6825938ea725d"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-fabric.pw.toml"
-hash = "098ec49cc1f557c2541557a3e251df920635ffb88dd185f4bc9d55e1f19710a9"
+hash = "ee39c879daaf0d36ac0045dffb5b2972d7edd5c4d67bad196a0e5096a96f4e7f"
 metafile = true
 
 [[files]]
@@ -5811,7 +5829,7 @@ metafile = true
 
 [[files]]
 file = "mods/item-descriptions.pw.toml"
-hash = "0367f5e02dca2956d0b5a47322a11de3908a37eaa579ca9de4c42562ccf86812"
+hash = "a64a9108f2631beab4da5667f379709b3e42000070d90569b8982284d7ce3aac"
 metafile = true
 
 [[files]]
@@ -6245,18 +6263,8 @@ hash = "0b4ab7d31631accf16a0783e8367fbd6a35902e0fec5410dc1ad393df65613fe"
 metafile = true
 
 [[files]]
-file = "mods/origins.pw.toml"
-hash = "6e6cf2415d0adb0b8c8357834186395693e32cb0ab7f31483323da48bfb7147a"
-metafile = true
-
-[[files]]
 file = "mods/overflowing-bars.pw.toml"
 hash = "4c1f6dcff3caee73a2f4059d4ccc3fda792cfffcde94329b2d4a390e2fc6ec45"
-metafile = true
-
-[[files]]
-file = "mods/overloaded-armor-bar.pw.toml"
-hash = "aa616bb0a97132b6f1b1144963dc74f046741669d349dc1c2e5648315931a249"
 metafile = true
 
 [[files]]
@@ -6366,7 +6374,7 @@ metafile = true
 
 [[files]]
 file = "mods/rads-origin-mod.pw.toml"
-hash = "bc4b0b462977e2e7629ee068f2c0b8224fb1e1e570171c11f5cb2dd9c7a495fe"
+hash = "4749ed8dd189c79018ac067f7dd137a95988ff00f05cdc7ba731232e85fce344"
 metafile = true
 
 [[files]]
@@ -6397,11 +6405,6 @@ metafile = true
 [[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "8575c870f0ac69dd32c179478a9760cc2a8ff734aa3a84343e177d856da9ad31"
-metafile = true
-
-[[files]]
-file = "mods/recipes-structures-field-guide-addon.pw.toml"
-hash = "4204f0cd95d0acb2c6340cf630787c8aea61c349d612e928c29b3a61c871fe66"
 metafile = true
 
 [[files]]
@@ -6944,8 +6947,37 @@ hash = "3772a1abae23b66918400c98bdab4f4b0193e57a602cbcbb8096bc67cade7320"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "249ef8c6b4e3c4e6e106bc25cf139d2fe3ccbbfe8843fb2b240c665e0c31ab61"
+metafile = true
+
+[[files]]
+file = "resourcepacks/freshly-twilighted.pw.toml"
+hash = "8d6eebaf8df960bb0a3d04b7cabab08307b2f0274b2ed5ec19bd9df13c658f77"
+metafile = true
+
+[[files]]
 file = "resourcepacks/just-expressions.pw.toml"
 hash = "11366386d00f8e7d47d336ce817aaee6fd1b34bcee99f9354f3cd4f72b84d3de"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mod-descriptions.pw.toml"
+hash = "9975320720a589e50d216bc36823155467d9f24b091a3e0e6960a25bfc4a36b7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/modded-omelet.pw.toml"
+hash = "ec741a0ff8a3730e517fe5fe475f7c11bd763229f999daa04e6ab73077f984e5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/static-grove-fieldguide-lang.zip"
+hash = "2dbec6b8844b0dc9da16d7b6ab5281b73e469724770f86d70d0e2172f645c5d0"
+
+[[files]]
+file = "resourcepacks/twilight-forest-jappa-pack.pw.toml"
+hash = "16c23a9648f115986ad2ec046c63ca7e44d822de1048abebaea59de092c8e83c"
 metafile = true
 
 [[files]]

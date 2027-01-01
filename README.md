@@ -12,7 +12,7 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 * 
 
 
-| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.2-orange) |
+| Platform | ![Main Version](https://img.shields.io/badge/Main%20(Stable)-v1.0.0-brightgreen) | ![Dev Version](https://img.shields.io/badge/Dev%20(Testing)-v1.0.3-orange) |
 | :--- | :--- | :--- |
 | **Prism Launcher** | [Download Prism.zip](https://setzke.github.io/static-grove/zips/main/static-grove-Prism.zip) | [Download Prism.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-Prism.zip) |
 | **CurseForge** | [Download CurseForge.zip](https://setzke.github.io/static-grove/zips/main/static-grove-CurseForge.zip) | [Download CurseForge.zip (Dev)](https://setzke.github.io/static-grove/zips/dev/static-grove-dev-CurseForge.zip) |
@@ -22,7 +22,29 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 
 ## Changelog
 
-### Dec 30, 2026
+### Dec 31, 2026
+`dev` **1.0.3**
+* Removed mod `Origins (Fabric)`
+* Removed mod `Overloaded Armor Bar`
+* Added resource pack `Modded Omelet - Modern Spawn Eggs`
+* Added resource pack `Fresh Animations`
+* Added resource pack `Freshly Twilighted [Fresh Animations x The Twilight Forest]`
+* Added resource pack `Mod Descriptions`
+* Added resource pack for custom field guide descriptions
+* Added mod `Colorful Hearts` (client side)
+* Added mod `AttributeFix`
+* Update mod `Rad's Origins Mod` 1.0.3 -> 1.0.4
+* Config: `Rad's Origins Mod` regular hearts
+* Config: `Default Options` will set resource packs load order upon pack update
+* Config: `Twilight Forest` disableUncrafting = true for clients. This saves like 10 minutes of server join time for some clients
+  * Will need to flip to false to have uncrafting in single player
+* Config: `Just Zoom` allows standalone mode
+* Config: `forge` don't auto-check for mod updates
+* Config: `Distant Horizons` generation and lod loading off by default, less CPU usage
+* Config: `Overflowing Bars` disable hearts, for `Colorful Hearts` to shine
+
+
+
 `dev` **1.0.2**
 * Removed mod `Hex Casting Additions`
 * Removed mod `Deadly Weather: lightning/thunder storms`
@@ -35,7 +57,6 @@ Working from my friend's modpack ([Static Grove](https://www.curseforge.com/mine
 * Added mod `Advancement Plaques`
 * Added mod `Distant Horizons: A Level of Detail mod`
 * Added mod `Field Guide`
-* Added mod `Recipes & Structures [Field Guide Addon]`
 * Added mod `Overflowing Bars` (Client Side)
 * Added mod `Default Options` (Client Side)
 * Added required mods for the above (Some only Client Side)

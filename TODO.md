@@ -2,18 +2,15 @@
 
 ## High Priority
 
-- Query: Field Guide missing entries
-- Possibly: Field Guide addons & 2D texture pack
-- DH disabled on clients by default
-- TEST: Just Zoom config.
-- Think about `Create: Infinite Railways`
-- Test `Overflowing Bars`
-- Add config for resource packs for Default Options
-
+- Fix double armor bar
 
 ## Low Priority / Polish
+- Remove redundant configs
+  - Remove all configs, run game, compare generated defaults to existing pack files
+  - Do again for server-specific loader
 - Keybind fixes if needed
 - Main menu / custom resource pack tweaks
+
 
 ## Backburner / Ideas
 - KubeJS recipes or custom tweaks

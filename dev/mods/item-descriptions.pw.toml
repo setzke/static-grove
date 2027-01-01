@@ -1,6 +1,6 @@
 name = "Item Descriptions"
 filename = "item-descriptions-2.5.4+1.20.1-forge.jar"
-side = "client"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -1,0 +1,4 @@
+#When false (the default), if you have more than 10 hearts (the elf and the giant Nephilim do) the mod draws the extra hearts as another row above the first.
+#Set this to true to leave the hearts alone and let the game or another mod (such as Colorful Hearts) draw them however it normally would.
+"Default Hearts" = true
+

@@ -1,0 +1,13 @@
+name = "Modded Omelet - Modern Spawn Eggs"
+filename = "Modded-Omelet-120-172.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "bdd26cba62c0218f633d98e483082977a5e77fd5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10053907
+project-id = 1296468

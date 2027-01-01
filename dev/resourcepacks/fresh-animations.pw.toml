@@ -1,0 +1,13 @@
+name = "Fresh Animations"
+filename = "FreshAnimations_v1.11.3_1.20.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "93b351858ff374e187f9e87dce88fbd2ea69e865"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10573914
+project-id = 453763

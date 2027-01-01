@@ -1,0 +1,3 @@
+#Resource pack IDs to have enabled by default on the first run.
+resourcePacks:["vanilla","mod_resources","mod/punchy:punchy","scholar:colored_books","scholar:chiseled_bookshelf_colored_books","Moonlight Mods Dynamic Assets","fabric","generated/fragmentum_layer","file/JustExpressions_v1.2.1.zip","file/FA+Player-v1.1.zip","file/FA-Player-Compats-1.3.6-mc1.20.1.zip","builtin/spawn/respawned_eggs","file/Modded-Omelet-120-172.zip","file/FreshAnimations_v1.11.3_1.20.zip","file/Twilight JAPPA Pack 1.0.0.zip","file/FreshlyTwilighted_v2.0.0_-1.20.1.zip","file/mod-descriptions-v11.1.zip","file/static-grove-fieldguide-lang.zip"]
+incompatibleResourcePacks:["file/mod-descriptions-v11.1.zip"]
