@@ -2,8 +2,6 @@
 
 ## High Priority
 
-- Fix double armor bar
-
 ## Low Priority / Polish
 - Remove redundant configs
   - Remove all configs, run game, compare generated defaults to existing pack files
