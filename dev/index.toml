@@ -2866,7 +2866,7 @@ hash = "56799d4414e2820ba765b077c64ced44ffa4f3b6777d9027529b875bffe5ac6c"
 
 [[files]]
 file = "config/defaultoptions-common.toml"
-hash = "59c26484350b60853a4fcebee8a53d380fc8de223f422e38aa0a3ff78f5d72bb"
+hash = "39de04027b4ad892d785dee6192e44a84d71faf4b9115167ae1911207cd4d305"
 
 [[files]]
 file = "config/dinnerware-client.toml"
